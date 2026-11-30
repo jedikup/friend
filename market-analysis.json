@@ -1,93 +1,79 @@
 {
-  "generated_at": "2026-11-27T16:02:13.628175+00:00",
-  "attempted_at": "2026-11-27T16:02:13.628175+00:00",
-  "slot": "22:00",
+  "generated_at": "2026-11-30T06:32:43.368861+00:00",
+  "attempted_at": "2026-11-30T06:32:43.368861+00:00",
+  "slot": "08:00",
   "live_quote": {
-    "spot": 3664.53,
-    "fx_usd_thb": 33.973,
+    "spot": 3665.58,
+    "fx_usd_thb": 33.96,
     "estimated_thb_per_baht": 58900,
-    "quote_updated": "2026-11-30T02:43:00.741873+00:00",
+    "quote_updated": "2026-11-30T06:17:00.552342+00:00",
     "fx_reference_date": "2026-11-30",
     "spot_source": "GoldPrice.dev · XAU/USD Spot",
     "fx_source": "Frankfurter · อัตราอ้างอิงรายวัน USD/THB"
   },
   "technical": {
-    "spot": 3635.06,
-    "fx_usd_thb": 34.009,
-    "estimated_thb_per_baht": 58450,
-    "daily_change_pct": 2.04,
+    "spot": 3665.58,
+    "fx_usd_thb": 33.96,
+    "estimated_thb_per_baht": 58900,
+    "daily_change_pct": 0.33,
     "indicators": {
-      "ema20": 3776.06,
-      "ema50": 3891.79,
+      "ema20": 3758.61,
+      "ema50": 3858.81,
       "ema200": null,
       "ema_reading": "Spot อยู่ใต้ EMA20/50; EMA200 ไม่มีข้อมูลจากประวัติ 30 วัน",
-      "rsi14": 32.8,
+      "rsi14": 40.2,
       "rsi_reading": "โมเมนตัมไม่สุดโต่ง; ต่ำกว่า 50 เอนอ่อน เหนือ 50 เอนแข็ง",
-      "macd": -116.67,
-      "macd_signal": -81.03,
-      "macd_hist": -35.63,
+      "macd": -102.75,
+      "macd_signal": -76.15,
+      "macd_hist": -26.6,
       "macd_reading": "แรงส่งลบ แต่เส้น MACD อยู่ใต้เส้นสัญญาณ",
-      "bb_upper": 4235.05,
-      "bb_mid": 3842.52,
-      "bb_lower": 3450.0,
+      "bb_upper": 4225.47,
+      "bb_mid": 3827.81,
+      "bb_lower": 3430.16,
       "bb_reading": "ราคาอยู่ในกรอบแถบ · ใช้ดูความผันผวน ไม่ใช่สัญญาณซื้อขายเดี่ยว",
-      "atr14": 106.79,
-      "atr_reading": "ช่วงแกว่งเฉลี่ยล่าสุดราว $106.79/oz ต่อวัน; ATR บอกขนาด ไม่บอกทิศทาง",
-      "source_note": "คำนวณจากแท่ง Gold Spot 1D ปิดแล้ว 22 แท่ง; snapshot 2026-11-26T00:00:00Z"
+      "atr14": 106.7,
+      "atr_reading": "ช่วงแกว่งเฉลี่ยล่าสุดราว $106.70/oz ต่อวัน; ATR บอกขนาด ไม่บอกทิศทาง",
+      "source_note": "คำนวณจากแท่ง Gold Spot 1D ปิดแล้ว 21 แท่ง; snapshot 2026-11-27T00:00:00Z"
     },
-    "atr14": 106.79,
+    "atr14": 106.7,
     "atr_period": 14,
-    "sma20": 3842.52,
+    "sma20": 3827.81,
     "sma_period": 20,
-    "ema50": 3891.79,
+    "ema50": 3858.81,
     "trend": "ขาลง",
     "support": [
       {
-        "low": 3509.05,
-        "high": 3547.49
+        "low": 3539.67,
+        "high": 3578.08
       },
       {
-        "low": 3483.68,
-        "high": 3522.13
+        "low": 3483.7,
+        "high": 3522.11
       }
     ],
     "resistance": [
       {
-        "low": 3722.63,
-        "high": 3761.07
+        "low": 3753.08,
+        "high": 3791.49
       },
       {
-        "low": 3882.12,
-        "high": 3920.56
+        "low": 3881.26,
+        "high": 3919.67
       }
     ],
     "last_closed_bar": {
-      "time": "2026-11-26T00:00:00Z",
-      "open": 3576.2925,
-      "high": 3607.0943,
-      "low": 3551.8695,
-      "close": 3562.5053
+      "time": "2026-11-27T00:00:00Z",
+      "open": 3562.6203,
+      "high": 3684.8535,
+      "low": 3558.4225,
+      "close": 3653.6283
     },
     "source": "GoldPrice.dev · XAU/USD Spot OHLC รายวัน (ใช้แท่งปิดแล้ว) + GoldPriceZone Spot/FX",
     "method": "Pivot swing 2 แท่งซ้าย/ขวา จัดกลุ่มระดับใกล้กันร่วมกับ high/low 10 วันและ ATR(14; ใช้ข้อมูล 14 แท่ง); SMA20 ใช้ข้อมูล 20 แท่ง; ราคาไทยประมาณการจาก Spot × USD/THB × 0.47296",
-    "quote_updated": "2026-11-27T15:47:00.63179+00:00",
-    "fx_reference_date": "2026-11-27"
+    "quote_updated": "2026-11-30T06:17:00.552342+00:00",
+    "fx_reference_date": "2026-11-30"
   },
   "daily_bars": [
-    {
-      "open": 4054.475,
-      "high": 4069.12,
-      "low": 4005.055,
-      "close": 4007.8554,
-      "time": "2026-10-29T00:00:00Z"
-    },
-    {
-      "open": 4008.18,
-      "high": 4019.42,
-      "low": 3870.225,
-      "close": 3875.245,
-      "time": "2026-10-30T00:00:00Z"
-    },
     {
       "open": 3899.095,
       "high": 3970.415,
@@ -227,45 +213,76 @@
       "low": 3551.8695,
       "close": 3562.5053,
       "time": "2026-11-26T00:00:00Z"
+    },
+    {
+      "open": 3562.6203,
+      "high": 3684.8535,
+      "low": 3558.4225,
+      "close": 3653.6283,
+      "time": "2026-11-27T00:00:00Z"
     }
   ],
-  "candidate_count": 32,
-  "update_slot": "evening",
+  "candidate_count": 30,
+  "update_slot": "morning",
   "analysis_type": "rules_based",
-  "market_summary": "สรุปง่าย ๆ: แรงขายยังนำ — ขาลง และราคาวันนี้ -0.35%\nSpot ล่าสุด $3,563.97/oz; SMA20 $3,858.16, EMA50 $3,925.93\nแนวรับ $3,483–$3,523; แนวต้าน $3,654–$3,693\nUSD/THB 34.0200: บาทอ่อนช่วยพยุงทองไทยบางส่วน แต่ไม่ลบผลจาก Spot ที่อ่อน\nข่าวที่รวบรวมเป็นบริบท ไม่ใช่หลักฐานเหตุและผล (เวลา quote: 2026-11-26T00:53:01.543114+00:00)",
+  "market_summary": "สรุปง่าย ๆ: สัญญาณยังผสม ควรรอทิศทางชัด — ขาลง และราคาวันนี้ +0.33%\nSpot ล่าสุด $3,665.58/oz; SMA20 $3,827.81, EMA50 $3,858.81\nแนวรับ $3,540–$3,578; แนวต้าน $3,753–$3,791\nUSD/THB 33.9600: บาทอ่อนช่วยพยุงทองไทยบางส่วน แต่ไม่ลบผลจาก Spot ที่อ่อน\nข่าวที่รวบรวมเป็นบริบท ไม่ใช่หลักฐานเหตุและผล (เวลา quote: 2026-11-30T06:17:00.552342+00:00)",
   "scenario": {
-    "one_week": "กรอบผันผวนจาก ATR: USD 3,319–3,809 (ไม่ใช่เป้าราคา)\n• กรณีหลัก: แรงขายยังนำจนกว่าจะปิดกลับเหนือแนวต้านใกล้\n• ยืนยันฟื้นเมื่อปิดเหนือ USD 3,654–3,693; ปิดหลุด USD 3,483–3,523 ให้ระวัง · แนวรับถัดไป USD 3,435–3,474",
-    "one_month": "กรอบผันผวนจาก ATR: USD 3,062–4,066 (ไม่ใช่เป้าราคา)\n• กรณีหลัก: ภาพยังเปราะบาง หากราคาต่ำกว่าค่าเฉลี่ยและแนวต้าน\n• ยืนยันฟื้นเมื่อปิดเหนือ USD 3,654–3,693; ปิดหลุด USD 3,483–3,523 ให้ระวัง · แนวรับถัดไป USD 3,435–3,474",
-    "three_months": "กรอบผันผวนจาก ATR: USD 2,695–4,433 (ไม่ใช่เป้าราคา)\n• กรณีหลัก: ระยะยาวขึ้นกับเงินเฟ้อ ดอกเบี้ย ดอลลาร์ และความเสี่ยงภูมิรัฐศาสตร์\n• ยืนยันฟื้นเมื่อปิดเหนือ USD 3,654–3,693; ปิดหลุด USD 3,483–3,523 ให้ระวัง · แนวรับถัดไป USD 3,435–3,474"
+    "one_week": "กรอบผันผวนจาก ATR: USD 3,427–3,904 (ไม่ใช่เป้าราคา)\n• กรณีหลัก: มีโอกาสแกว่งในกรอบ รอปิดยืนยันเหนือแนวต้านหรือใต้แนวรับ\n• ยืนยันฟื้นเมื่อปิดเหนือ USD 3,753–3,791; ปิดหลุด USD 3,540–3,578 ให้ระวัง · แนวรับถัดไป USD 3,484–3,522",
+    "one_month": "กรอบผันผวนจาก ATR: USD 3,177–4,155 (ไม่ใช่เป้าราคา)\n• กรณีหลัก: ทิศทางยังไม่ชัด ให้ติดตามการยืนเหนือ/หลุดระดับสำคัญ\n• ยืนยันฟื้นเมื่อปิดเหนือ USD 3,753–3,791; ปิดหลุด USD 3,540–3,578 ให้ระวัง · แนวรับถัดไป USD 3,484–3,522",
+    "three_months": "กรอบผันผวนจาก ATR: USD 2,819–4,512 (ไม่ใช่เป้าราคา)\n• กรณีหลัก: ระยะยาวขึ้นกับเงินเฟ้อ ดอกเบี้ย ดอลลาร์ และความเสี่ยงภูมิรัฐศาสตร์\n• ยืนยันฟื้นเมื่อปิดเหนือ USD 3,753–3,791; ปิดหลุด USD 3,540–3,578 ให้ระวัง · แนวรับถัดไป USD 3,484–3,522"
   },
   "scenario_dates": {
-    "one_week": "26 พ.ย. 2569 – 3 ธ.ค. 2569",
-    "one_month": "26 พ.ย. 2569 – 26 ธ.ค. 2569",
-    "three_months": "26 พ.ย. 2569 – 26 ก.พ. 2570"
+    "one_week": "30 พ.ย. 2569 – 7 ธ.ค. 2569",
+    "one_month": "30 พ.ย. 2569 – 30 ธ.ค. 2569",
+    "three_months": "30 พ.ย. 2569 – 28 ก.พ. 2570"
   },
   "plan": [
-    "ตอนนี้: รอจังหวะ ไม่ไล่ซื้อ; Spot อัปเดต 2026-11-26T00:53:01.543114+00:00",
-    "ซื้อย่อ: พิจารณาเมื่อเข้าใกล้แนวรับ $3,483–$3,523 และกราฟ 4H กลับตัว; ถ้าปิดหลุดขอบล่างให้ยกเลิกแผน ไม่ถัวขาดทุน",
-    "ซื้อตามแรง: รอราคาปิดเหนือ $3,693 และยืนทดสอบซ้ำได้; หากกลับลงใต้ระดับทะลุให้หยุดแผน",
-    "ขาย/ลดความเสี่ยง: หากเด้งไม่ผ่าน $3,654–$3,693 พิจารณาทยอยลด; หากปิดหลุดแนวรับ $3,483 ให้ทบทวนสถานะ",
-    "เทียบไทยโดยประมาณ: แนวรับ ฿56,050–฿56,700; แนวต้าน ฿58,800–฿59,400 คำนวณจาก Spot × USD/THB 34.0200 × 0.47296 ไม่ใช่ราคาสมาคมฯ และไม่รวมส่วนต่างร้าน",
-    "ก่อนส่งคำสั่ง เช็ก Spot $3,563.97, USD/THB 34.0200 และราคาสมาคมฯ ล่าสุด; ATR(14) $109.52 บอกขนาดการแกว่ง ไม่ได้บอกทิศทาง"
+    "ตอนนี้: รอจังหวะ ไม่ไล่ซื้อ; Spot อัปเดต 2026-11-30T06:17:00.552342+00:00",
+    "ซื้อย่อ: พิจารณาเมื่อเข้าใกล้แนวรับ $3,540–$3,578 และกราฟ 4H กลับตัว; ถ้าปิดหลุดขอบล่างให้ยกเลิกแผน ไม่ถัวขาดทุน",
+    "ซื้อตามแรง: รอราคาปิดเหนือ $3,791 และยืนทดสอบซ้ำได้; หากกลับลงใต้ระดับทะลุให้หยุดแผน",
+    "ขาย/ลดความเสี่ยง: หากเด้งไม่ผ่าน $3,753–$3,791 พิจารณาทยอยลด; หากปิดหลุดแนวรับ $3,540 ให้ทบทวนสถานะ",
+    "เทียบไทยโดยประมาณ: แนวรับ ฿56,850–฿57,450; แนวต้าน ฿60,300–฿60,900 คำนวณจาก Spot × USD/THB 33.9600 × 0.47296 ไม่ใช่ราคาสมาคมฯ และไม่รวมส่วนต่างร้าน",
+    "ก่อนส่งคำสั่ง เช็ก Spot $3,665.58, USD/THB 33.9600 และราคาสมาคมฯ ล่าสุด; ATR(14) $106.70 บอกขนาดการแกว่ง ไม่ได้บอกทิศทาง"
   ],
   "news": [
     {
-      "id": "N26",
-      "title": "EUR/USD Forecast: Fresh data to shape bets on next Fed and ECB decisions - FXStreet",
-      "publisher": "FXStreet",
-      "published": "2026-11-27T14:49:23+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc3NkTlU4a2hUYzU4aUJhSzdacjZoalJTaExvdy1Sc3VtWEJsclVORHRlVXVKWVVjS1RuRVpvNlV1RU1CaTdSNXg2OU5waW16X3p2MDRQeUwyc0NCbmkwQnJRbWlXZDRFLVg2bzFzRXg3aDBhbzlwNmFEN2pRZWxRVXB3eWp4Z0hrOE1BNzBWdDBDR1FyZS11YmRqWjF2c1FLdGxCZThzZHpOMEtjMWg4ems4Wnc0Ylh6eG9pM0p5ZS1VelB5UFpoQzNoNnpocG5GQmpKUVQ3S3l5TlRrSGc?oc=5",
-      "snippet": "EUR/USD Forecast: Fresh data to shape bets on next Fed and ECB decisions FXStreet",
-      "summary": "EUR/USD Forecast: Fresh data to shape bets on next Fed and ECB decisions FXStreet",
+      "id": "N30",
+      "title": "ราคาทองวันนี้ 30 พ.ย. เปิดตลาดปรับตัวขึ้น 200 บาท ลุ้นแตะ 60,000 บาท - The Bangkok Insight",
+      "publisher": "The Bangkok Insight",
+      "published": "2026-11-30T02:20:50+00:00",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52OG1CU0tuaEprSHJoUFpnRXdxaEdjalpELXl3UmVsMVNRLVIxV0xaNVJOaklmU25Ta3B4UnItTnZqNHlGUzE1MDZyMmhScVNXRmJIUGpMTk9rUWNzUjJDU2RCVFdWbUVKbDl1eHdNZkUtYW1GN0hHag?oc=5",
+      "snippet": "ราคาทองวันนี้ 30 พ.ย. เปิดตลาดปรับตัวขึ้น 200 บาท ลุ้นแตะ 60,000 บาท The Bangkok Insight",
+      "summary": "ราคาทองวันนี้ 30 พ.ย. เปิดตลาดปรับตัวขึ้น 200 บาท ลุ้นแตะ 60,000 บาท The Bangkok Insight",
       "direction": "watch",
       "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
     },
     {
-      "id": "N29",
+      "id": "N28",
+      "title": "ราคาทองวันนี้ 28 พ.ย. ประกาศครั้งเดียว! ลด 200 บาท ทองแท่งขายออก 58,750 บาท - The Bangkok Insight",
+      "publisher": "The Bangkok Insight",
+      "published": "2026-11-28T02:52:05+00:00",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5UNHY1cGZzVEY5ZTlGcVVhalFidUlLZHVyR2VObUJGQVNGbURpWXBwS0JZdUNSRVY2QXgyejJxVGdRN3VTb1FWNWlkM2NCdWtEVmJtYWR0WkVYQ2R3M1hWVnZvODNJeVFiTlpRbmUwTEh6Q1J6c0tkbg?oc=5",
+      "snippet": "ราคาทองวันนี้ 28 พ.ย. ประกาศครั้งเดียว! ลด 200 บาท ทองแท่งขายออก 58,750 บาท The Bangkok Insight",
+      "summary": "ราคาทองวันนี้ 28 พ.ย. ประกาศครั้งเดียว! ลด 200 บาท ทองแท่งขายออก 58,750 บาท The Bangkok Insight",
+      "direction": "watch",
+      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
+      "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
+    },
+    {
+      "id": "N5",
+      "title": "Gold defies surging US Dollar and Treasury yields as bulls target $3,700 - FXStreet",
+      "publisher": "FXStreet",
+      "published": "2026-11-27T18:19:27+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTTA5LTNDRTlvTmJpZHZHb3FIMjlGUlpyM0xoWjlZNWREb3lCZ2ZpOVRHUjRVeThzcFRYRVpHalFIV3NUTG91ekFweXVkblA2MUJKUThadVgxSkczRWo2OW5tSWd0Mld1YVFOdHBZUTZ2Z3k3Y0V1d1B2Z3Y3VFduQnhmN0p3OGdhQUotWUFtdjFjeXNDMEtxc3AzZVYxeTMweHM0SUdiT1B4cDE5cG5YYVBLUVk?oc=5",
+      "snippet": "Gold defies surging US Dollar and Treasury yields as bulls target $3,700 FXStreet",
+      "summary": "Gold defies surging US Dollar and Treasury yields as bulls target $3,700 FXStreet",
+      "direction": "watch",
+      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
+      "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
+    },
+    {
+      "id": "N27",
       "title": "Thai gold rises THB1,400 as renewed buying lifts global bullion prices - Nation Thailand",
       "publisher": "Nation Thailand",
       "published": "2026-11-27T12:03:00+00:00",
@@ -277,19 +294,7 @@
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวรายงานราคาทองแข็งขึ้น"
     },
     {
-      "id": "N27",
-      "title": "Gold Faces Weekend Risk as Fed Rate Bets and Iran Tensions Rattle Markets - Investing.com UK",
-      "publisher": "Investing.com UK",
-      "published": "2026-11-27T08:13:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdUh5dDJ5SEVtMmlOOERYZTROMXdOUVd1eldUVDlrNkpjWk9yWW5NM3A4YUlfeHJwaTdOWFE0aUw4dzlfVkxobjh3em1JRjNPUk95MGFlc0VPVTFmc2tpN1hoeDdZOW0zN2laRTFxZjllc3RiQ2JUd0h1TmxvdlQ3Z04yVFliaURVV3B1bmRjbnNmSGgzMjdXcTlfaG51R2dtU1pQWXVNOXd1Z3VEalRoazdRMEFYZXRu?oc=5",
-      "snippet": "Gold Faces Weekend Risk as Fed Rate Bets and Iran Tensions Rattle Markets Investing.com UK",
-      "summary": "Gold Faces Weekend Risk as Fed Rate Bets and Iran Tensions Rattle Markets Investing.com UK",
-      "direction": "watch",
-      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
-      "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
-    },
-    {
-      "id": "N32",
+      "id": "N29",
       "title": "ฟื้นต่อเนื่อง! ราคาทองวันนี้ 27 พ.ย. เปิดตลาดทะยาน 650 บาท ทองแท่งขายออก - The Bangkok Insight",
       "publisher": "The Bangkok Insight",
       "published": "2026-11-27T02:30:10+00:00",
@@ -313,19 +318,19 @@
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
     },
     {
-      "id": "N17",
-      "title": "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes - Bloomberg.com",
-      "publisher": "Bloomberg.com",
+      "id": "N19",
+      "title": "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes - Bloomberg",
+      "publisher": "Bloomberg",
       "published": "2026-11-26T17:02:41+00:00",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWk5iY21FejJMUDVfS2h4ekdoUnQ1RndSalFWS2pkZzJZY1AwSXRnY1otVEdsMUdRVWZJV0NKSUxEM3Boc2VlQXNMMWkweGxJSWVGaFJHcC1qWTk0WTdIbXR0Z3VNQ2N2R054YXZMa1I2eVk4RjU5T09FelF5ZC1KdGJRYnV5bFdvMjJoRzBpMjNoUDkzMDJiTmdvejdOMF85Vy1JZU16eEI1M3VzVlBNa0RyMjk?oc=5",
-      "snippet": "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes Bloomberg.com",
-      "summary": "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes Bloomberg.com",
+      "snippet": "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes Bloomberg",
+      "summary": "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes Bloomberg",
       "direction": "watch",
       "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
     },
     {
-      "id": "N11",
+      "id": "N13",
       "title": "US economy roars ahead in third quarter, inflation remains high in October - Reuters",
       "publisher": "Reuters",
       "published": "2026-11-25T22:06:55+00:00",
@@ -337,7 +342,7 @@
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
     },
     {
-      "id": "N6",
+      "id": "N7",
       "title": "Fed policymakers at odds over causes of high inflation - Reuters",
       "publisher": "Reuters",
       "published": "2026-11-25T20:50:24+00:00",
@@ -349,19 +354,19 @@
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
     },
     {
-      "id": "N20",
-      "title": "Bitcoin briefly slips below $58K as hot PCE inflation fuels Fed rate hike bets - FXStreet",
+      "id": "N4",
+      "title": "Gold sinks despite falling US yields as core PCE hits 3.3% - FXStreet",
       "publisher": "FXStreet",
-      "published": "2026-11-25T17:58:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTzRIajFxeWJkMDZvemlHdGVObm1BSnA3VHFOaldnRUxqN0tCNEYyNW9qV1VrbmdRZ0tta2liRFd2MzlwSjdtWmhYM0V2TjZySExfWGVVZTZaNHFzRnJrWDE4RUh1Y09XcmFEam15b0dLQlNxRVJRcVY5dDdWTnRoX2VsVEotWi1Xc0dtdUd4ZFVkU3FKaXFGRmkwTkhhXzQ0ZFo5alR6czlydTdpSm0ycnhWa1RZXzU0UmR5bHdtTkZNU2J5c1RfaWp5RUEyVENjODVR?oc=5",
-      "snippet": "Bitcoin briefly slips below $58K as hot PCE inflation fuels Fed rate hike bets FXStreet",
-      "summary": "Bitcoin briefly slips below $58K as hot PCE inflation fuels Fed rate hike bets FXStreet",
+      "published": "2026-11-25T19:33:39+00:00",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc3lNSXJsTVNvNVpGT08tV2pLNV9RQ2MwSnZvbU5Nd2l6OWY2Y1lNQTZSRTExTkZCdnFCLU1ScHY2RXRlQU5OQnF2eEJWRnVOd1dWejI1eng5RHdJMi15YlhMb3A0V2loMjExN1FkLTd4X2hxTHI1MFpQSDVGQ1lYbWhWV29tekhwVW51NlNLeGt5Z1MwRjZNSEplTUdnWndy?oc=5",
+      "snippet": "Gold sinks despite falling US yields as core PCE hits 3.3% FXStreet",
+      "summary": "Gold sinks despite falling US yields as core PCE hits 3.3% FXStreet",
       "direction": "down",
-      "response": "ประเมินเบื้องต้นจากพาดหัว: ตลาดกังวลดอกเบี้ยสูง/ขึ้นดอกเบี้ย · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
-      "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · ตลาดกังวลดอกเบี้ยสูง/ขึ้นดอกเบี้ย"
+      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวรายงานราคาทองอ่อนตัว · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
+      "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวรายงานราคาทองอ่อนตัว"
     },
     {
-      "id": "N7",
+      "id": "N8",
       "title": "Inflation gets worse. Now the Fed has no choice but to raise U.S. interest rates. - MarketWatch",
       "publisher": "MarketWatch",
       "published": "2026-11-25T17:31:00+00:00",
@@ -373,7 +378,7 @@
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
     },
     {
-      "id": "N15",
+      "id": "N18",
       "title": "US PCE inflation keeps Fed on course for more tightening - Financial Times",
       "publisher": "Financial Times",
       "published": "2026-11-25T15:12:01+00:00",
@@ -385,7 +390,7 @@
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
     },
     {
-      "id": "N22",
+      "id": "N23",
       "title": "Gold sinks below $3,500 as hawkish Fed bets and equity rout fuel selling - FXStreet",
       "publisher": "FXStreet",
       "published": "2026-11-25T15:10:06+00:00",
@@ -397,7 +402,19 @@
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวรายงานราคาทองอ่อนตัว"
     },
     {
-      "id": "N8",
+      "id": "N12",
+      "title": "Gold falls to more than one-year low after data shows US inflation rose further - Reuters",
+      "publisher": "Reuters",
+      "published": "2026-11-25T14:44:34+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV1p3ZkduX2FrdGJhMEMtbmNXNTgxN05HeDFsX2xxNDBkWXZQVkFWS3NzNFpITzZ2RnRyYXVZQ1k5bmthekYzdG9aSDVxcGZGS1RxMnNTTHNRRkQyQWFoWm1zNXVfd2hVQW96VHQ1ZFd4eU04cXNTRWk0cFJ4LS1PLUd1eUFmN3Y4ZjJQbXZpVkd3UQ?oc=5",
+      "snippet": "Gold falls to more than one-year low after data shows US inflation rose further Reuters",
+      "summary": "Gold falls to more than one-year low after data shows US inflation rose further Reuters",
+      "direction": "down",
+      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวรายงานราคาทองอ่อนตัว · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
+      "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวรายงานราคาทองอ่อนตัว"
+    },
+    {
+      "id": "N9",
       "title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike - ABC News - Breaking News, Latest News and Videos",
       "publisher": "ABC News - Breaking News, Latest News and Videos",
       "published": "2026-11-25T14:23:39+00:00",
@@ -409,7 +426,7 @@
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
     },
     {
-      "id": "N14",
+      "id": "N17",
       "title": "Gold prices drop another 1% as US Q3 GDP revised to 4.3% with contained PCE inflation - Kitco",
       "publisher": "Kitco",
       "published": "2026-11-25T13:51:16+00:00",
@@ -421,7 +438,7 @@
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวรายงานราคาทองอ่อนตัว"
     },
     {
-      "id": "N9",
+      "id": "N10",
       "title": "Breaking: US core PCE inflation rises to 3.3% YoY in October vs 3.2% expected - FXStreet",
       "publisher": "FXStreet",
       "published": "2026-11-25T13:40:27+00:00",
@@ -433,7 +450,7 @@
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
     },
     {
-      "id": "N5",
+      "id": "N6",
       "title": "Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank - CNBC",
       "publisher": "CNBC",
       "published": "2026-11-25T13:31:45+00:00",
@@ -457,7 +474,7 @@
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวรายงานราคาทองอ่อนตัว"
     },
     {
-      "id": "N18",
+      "id": "N20",
       "title": "Euro weakens against US Dollar ahead of key US PCE inflation data - FXStreet",
       "publisher": "FXStreet",
       "published": "2026-11-25T11:32:24+00:00",
@@ -467,69 +484,44 @@
       "direction": "watch",
       "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
-    },
-    {
-      "id": "N23",
-      "title": "Gold stays weak below $3,550 as traders await US PCE data for Fed cues amid firmer USD - FXStreet",
-      "publisher": "FXStreet",
-      "published": "2026-11-25T08:39:29+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPazJfN0xfN3BadFdDQ3M0U1lZYzRPbnV3aGdjUG5OdFZhTnJVcms4dlIxelpFX2ZCUFpoc0lLc1hsTU0talE3U2JnTTQwTzd0M3d6YVoyQjkwb290WlNLZzZSdkQwdkdaNkR3ZnNVNlZQSjhEVmNPVXh5SFJEYllkUUowVlduSnptd0hrYWJsTllmSl9hMGJ6TFRVZVB1Q19nN0UyRTlzZkxUb2dZQnA3RHFJOXVxekZ5ZmdjZHBiODdVUEp1b0FEMQ?oc=5",
-      "snippet": "Gold stays weak below $3,550 as traders await US PCE data for Fed cues amid firmer USD FXStreet",
-      "summary": "Gold stays weak below $3,550 as traders await US PCE data for Fed cues amid firmer USD FXStreet",
-      "direction": "watch",
-      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
-      "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
-    },
-    {
-      "id": "N16",
-      "title": "Forex Today: US Dollar rebounds ahead of critical PCE inflation data - FXStreet",
-      "publisher": "FXStreet",
-      "published": "2026-11-25T06:57:33+00:00",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOGttVEN4VmtqemxBTFVuTVdKWk1qWVVQNVNPR0oxeURzaVM0UF92bU1oNW91RjVqQVFQRVE3ejFiczJYTERoeFlmSGVud1kyb2JGM1J2TjFfNnFja0I3R3REVFFXc1BUUzVoa3FvTFV6dzg0MmpwZXRIZHBTVmR3a1pRMnRwV2ZPaWNPTXQwZVo4dm1NUVVacVBYZFNkZ2I5cVdFcGkzdHBTNjVwLVhn?oc=5",
-      "snippet": "Forex Today: US Dollar rebounds ahead of critical PCE inflation data FXStreet",
-      "summary": "Forex Today: US Dollar rebounds ahead of critical PCE inflation data FXStreet",
-      "direction": "watch",
-      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
-      "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
     }
   ],
   "hot_news": [
     {
-      "id": "N17",
-      "title": "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes - Bloomberg.com",
-      "publisher": "Bloomberg.com",
+      "id": "N19",
+      "title": "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes - Bloomberg",
+      "publisher": "Bloomberg",
       "published": "2026-11-26T17:02:41+00:00",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWk5iY21FejJMUDVfS2h4ekdoUnQ1RndSalFWS2pkZzJZY1AwSXRnY1otVEdsMUdRVWZJV0NKSUxEM3Boc2VlQXNMMWkweGxJSWVGaFJHcC1qWTk0WTdIbXR0Z3VNQ2N2R054YXZMa1I2eVk4RjU5T09FelF5ZC1KdGJRYnV5bFdvMjJoRzBpMjNoUDkzMDJiTmdvejdOMF85Vy1JZU16eEI1M3VzVlBNa0RyMjk?oc=5",
-      "snippet": "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes Bloomberg.com",
-      "summary": "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes Bloomberg.com",
+      "snippet": "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes Bloomberg",
+      "summary": "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes Bloomberg",
       "direction": "watch",
       "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้",
       "hot_reason": "คัดจากคำในพาดหัว: กล่าวถึงราคาทอง + ดอกเบี้ย/ยีลด์ + น้ำมัน/เงินเฟ้อ"
     },
     {
-      "id": "N27",
-      "title": "Gold Faces Weekend Risk as Fed Rate Bets and Iran Tensions Rattle Markets - Investing.com UK",
-      "publisher": "Investing.com UK",
-      "published": "2026-11-27T08:13:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdUh5dDJ5SEVtMmlOOERYZTROMXdOUVd1eldUVDlrNkpjWk9yWW5NM3A4YUlfeHJwaTdOWFE0aUw4dzlfVkxobjh3em1JRjNPUk95MGFlc0VPVTFmc2tpN1hoeDdZOW0zN2laRTFxZjllc3RiQ2JUd0h1TmxvdlQ3Z04yVFliaURVV3B1bmRjbnNmSGgzMjdXcTlfaG51R2dtU1pQWXVNOXd1Z3VEalRoazdRMEFYZXRu?oc=5",
-      "snippet": "Gold Faces Weekend Risk as Fed Rate Bets and Iran Tensions Rattle Markets Investing.com UK",
-      "summary": "Gold Faces Weekend Risk as Fed Rate Bets and Iran Tensions Rattle Markets Investing.com UK",
-      "direction": "watch",
-      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
-      "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้",
-      "hot_reason": "คัดจากคำในพาดหัว: กล่าวถึงราคาทอง + ดอกเบี้ย/ยีลด์ + ภูมิรัฐศาสตร์"
+      "id": "N12",
+      "title": "Gold falls to more than one-year low after data shows US inflation rose further - Reuters",
+      "publisher": "Reuters",
+      "published": "2026-11-25T14:44:34+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV1p3ZkduX2FrdGJhMEMtbmNXNTgxN05HeDFsX2xxNDBkWXZQVkFWS3NzNFpITzZ2RnRyYXVZQ1k5bmthekYzdG9aSDVxcGZGS1RxMnNTTHNRRkQyQWFoWm1zNXVfd2hVQW96VHQ1ZFd4eU04cXNTRWk0cFJ4LS1PLUd1eUFmN3Y4ZjJQbXZpVkd3UQ?oc=5",
+      "snippet": "Gold falls to more than one-year low after data shows US inflation rose further Reuters",
+      "summary": "Gold falls to more than one-year low after data shows US inflation rose further Reuters",
+      "direction": "down",
+      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวรายงานราคาทองอ่อนตัว · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
+      "market_reaction": "ข้อมูลราคาเคลื่อนไหวขึ้นในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวรายงานราคาทองอ่อนตัว",
+      "hot_reason": "คัดจากคำในพาดหัว: กล่าวถึงราคาทอง + น้ำมัน/เงินเฟ้อ"
     }
   ],
-  "news_updated_at": "2026-11-27T16:02:17.228911+00:00",
-  "news_candidates": 32,
-  "ai_updated_at": "2026-11-26T01:08:26.289604+00:00",
+  "news_updated_at": "2026-11-30T06:32:46.019685+00:00",
+  "news_candidates": 30,
+  "ai_updated_at": "2026-11-30T06:32:46.019685+00:00",
   "status": {
     "technical": "ok",
     "news": "rss_headline_heuristic",
-    "ai": "preserved_morning_analysis",
-    "live_quote": "ok"
+    "ai": "rules_based_no_api_key"
   },
   "news_source_note": "พาดหัว/ข้อความย่อจาก Google News RSS; หากไม่มี API key จะประเมินทิศทางด้วยกฎคำสำคัญเบื้องต้น ไม่ใช่การอ่านบทความเต็ม และไม่ยืนยันว่าเป็นสาเหตุของราคา",
-  "generated_at_bangkok": "2026-11-27T23:02:13.628175+07:00"
+  "generated_at_bangkok": "2026-11-30T13:32:43.368861+07:00"
 }
