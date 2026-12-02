@@ -9,7 +9,7 @@ on:
       - "index.html"
   schedule:
     # Price feed checked every 10 minutes; script runs full analysis only at Bangkok 08:00/22:00.
-    # Evening recovery runs refresh quotes, news and levels while preserving the morning Scenario and plan.
+    # Evening recovery refreshes quotes, news and levels while preserving the morning Scenario and plan.
     - cron: '*/10 * * * *'
   workflow_dispatch:
 
