@@ -4,10 +4,10 @@
   "slot": "08:00",
   "live_quote": {
     "spot": 3796.17,
-    "fx_usd_thb": 33.941,
+    "fx_usd_thb": 33.957,
     "estimated_thb_per_baht": 60950,
     "quote_updated": "2026-12-04T22:08:00.661505+00:00",
-    "fx_reference_date": "2026-12-04",
+    "fx_reference_date": "2026-12-05",
     "spot_source": "GoldPrice.dev · XAU/USD Spot",
     "fx_source": "Frankfurter · อัตราอ้างอิงรายวัน USD/THB"
   },
@@ -483,7 +483,8 @@
   "status": {
     "technical": "ok",
     "news": "rss_headline_heuristic",
-    "ai": "rules_based_no_api_key"
+    "ai": "rules_based_no_api_key",
+    "live_quote": "ok"
   },
   "news_source_note": "พาดหัว/ข้อความย่อจาก Google News RSS; หากไม่มี API key จะประเมินทิศทางด้วยกฎคำสำคัญเบื้องต้น ไม่ใช่การอ่านบทความเต็ม และไม่ยืนยันว่าเป็นสาเหตุของราคา",
   "generated_at_bangkok": "2026-12-05T08:21:07.133762+07:00"
