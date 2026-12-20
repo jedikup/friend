@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T15:23:13.815675+00:00",
-  "attempted_at": "2026-12-18T15:23:13.815675+00:00",
+  "generated_at": "2026-12-20T15:36:09.853437+00:00",
+  "attempted_at": "2026-12-20T15:36:09.853437+00:00",
   "slot": "22:00",
   "live_quote": {
     "spot": 3657.88,
@@ -12,20 +12,20 @@
     "fx_source": "Frankfurter · อัตราอ้างอิงรายวัน USD/THB"
   },
   "technical": {
-    "spot": 3631.25,
-    "fx_usd_thb": 34.088,
-    "estimated_thb_per_baht": 58550,
-    "daily_change_pct": -1.62,
+    "spot": 3657.88,
+    "fx_usd_thb": 34.149,
+    "estimated_thb_per_baht": 59100,
+    "daily_change_pct": -0.9,
     "indicators": {
-      "ema20": 3681.76,
-      "ema50": 3649.34,
+      "ema20": 3685.87,
+      "ema50": 3661.3,
       "ema200": null,
       "ema_reading": "Spot อยู่ใต้ EMA20/50; EMA200 ไม่มีข้อมูลจากประวัติ 30 วัน",
-      "rsi14": 53,
+      "rsi14": 52.8,
       "rsi_reading": "โมเมนตัมไม่สุดโต่ง; ต่ำกว่า 50 เอนอ่อน เหนือ 50 เอนแข็ง",
-      "macd": 21.58,
-      "macd_signal": 27.45,
-      "macd_hist": -5.87,
+      "macd": 16.58,
+      "macd_signal": 21.82,
+      "macd_hist": -5.24,
       "macd_reading": "แรงส่งลบ แต่เส้น MACD อยู่ใต้เส้นสัญญาณ",
       "bb_upper": 3829.39,
       "bb_mid": 3677.79,
@@ -33,22 +33,22 @@
       "bb_reading": "ราคาอยู่ในกรอบแถบ · ใช้ดูความผันผวน ไม่ใช่สัญญาณซื้อขายเดี่ยว",
       "atr14": 97.96,
       "atr_reading": "ช่วงแกว่งเฉลี่ยล่าสุดราว $97.96/oz ต่อวัน; ATR บอกขนาด ไม่บอกทิศทาง",
-      "source_note": "คำนวณจากแท่ง Gold Spot 1D ปิดแล้ว 22 แท่ง; snapshot 2026-12-17T00:00:00Z"
+      "source_note": "คำนวณจากแท่ง Gold Spot 1D ปิดแล้ว 20 แท่ง; snapshot 2026-12-17T00:00:00Z"
     },
     "atr14": 97.96,
     "atr_period": 14,
     "sma20": 3677.79,
     "sma_period": 20,
-    "ema50": 3649.34,
+    "ema50": 3661.3,
     "trend": "แกว่งตัว/สัญญาณผสม",
     "support": [
       {
-        "low": 3595.61,
-        "high": 3630.87
+        "low": 3623.65,
+        "high": 3658.92
       },
       {
-        "low": 3553.03,
-        "high": 3588.29
+        "low": 3595.61,
+        "high": 3630.87
       }
     ],
     "resistance": [
@@ -57,8 +57,8 @@
         "high": 3744.09
       },
       {
-        "low": 3711.58,
-        "high": 3746.84
+        "low": 3738.21,
+        "high": 3773.47
       }
     ],
     "last_closed_bar": {
@@ -70,24 +70,10 @@
     },
     "source": "GoldPrice.dev · XAU/USD Spot OHLC รายวัน (ใช้แท่งปิดแล้ว) + GoldPriceZone Spot/FX",
     "method": "Pivot swing 2 แท่งซ้าย/ขวา จัดกลุ่มระดับใกล้กันร่วมกับ high/low 10 วันและ ATR(14; ใช้ข้อมูล 14 แท่ง); SMA20 ใช้ข้อมูล 20 แท่ง; ราคาไทยประมาณการจาก Spot × USD/THB × 0.47296",
-    "quote_updated": "2026-12-18T15:08:00.593148+00:00",
-    "fx_reference_date": "2026-12-18"
+    "quote_updated": "2026-12-18T22:08:00.57448+00:00",
+    "fx_reference_date": "2026-12-20"
   },
   "daily_bars": [
-    {
-      "open": 3739.1748,
-      "high": 3758.0382,
-      "low": 3590.6439,
-      "close": 3606.7685,
-      "time": "2026-11-19T00:00:00Z"
-    },
-    {
-      "open": 3606.5185,
-      "high": 3626.6438,
-      "low": 3502.905,
-      "close": 3539.3718,
-      "time": "2026-11-20T00:00:00Z"
-    },
     {
       "open": 3583.22,
       "high": 3689.6056,
@@ -229,7 +215,7 @@
       "time": "2026-12-17T00:00:00Z"
     }
   ],
-  "candidate_count": 12,
+  "candidate_count": 15,
   "update_slot": "evening",
   "analysis_type": "rules_based",
   "market_summary": "สรุปง่าย ๆ: สัญญาณยังผสม ควรรอทิศทางชัด — แกว่งตัว/สัญญาณผสม และราคาวันนี้ +0.36%\nSpot ล่าสุด $3,765.88/oz; SMA20 $3,707.54, EMA50 $3,850.66\nแนวรับ $3,627–$3,670; แนวต้าน $3,802–$3,844\nUSD/THB 33.8870: บาทอ่อนช่วยพยุงทองไทยบางส่วน แต่ไม่ลบผลจาก Spot ที่อ่อน\nข่าวที่รวบรวมเป็นบริบท ไม่ใช่หลักฐานเหตุและผล (เวลา quote: 2026-12-09T01:00:00.653767+00:00)",
@@ -253,34 +239,34 @@
   ],
   "news": [
     {
-      "id": "AP20261218A",
-      "title": "เงินเฟ้อและความเชื่อมั่นผู้บริโภคสหรัฐฯ เป็นจุดจับตาสัปดาห์วันหยุด",
-      "publisher": "Associated Press",
-      "published": "2026-12-18T16:22:58+00:00",
-      "url": "https://apnews.com/article/inflation-consumer-confidence-fed-economy-496590756f9fb0e0e5685204a1f4de36",
-      "snippet": "AP รายงานกำหนดข้อมูลเงินเฟ้อและความเชื่อมั่นผู้บริโภคสหรัฐฯ ในสัปดาห์วันหยุด",
-      "summary": "ข้อมูลเงินเฟ้อและความเชื่อมั่นอาจเปลี่ยนมุมมองดอกเบี้ยสหรัฐฯ",
+      "id": "N9",
+      "title": "Iran war threatens Gulf recovery as U.S. tightens oil sanctions - Investing.com",
+      "publisher": "Investing.com",
+      "published": "2026-12-19T06:46:34+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLVFwR0RId19pU2tGOEhqZkdIZUpFNkxMUUgzN1ZKWlRPcWlTQXdxc3hhejBnbEVVS2ctMTJxeTVlR1loNDB5am91a01zVm9zck5yZDZ5bjdDUHJFVHUyX3lrc3hISk1zMWw4RWNOUFhpSlpLOThZOUM5dnE3dHRnSmJ1RlFObmdPRFF0aGo5dzdzdHBTak9adWU3ZFdtN21Jb2pXek4yeG5LOFlvV2pEMFVxWQ?oc=5",
+      "snippet": "Iran war threatens Gulf recovery as U.S. tightens oil sanctions Investing.com",
+      "summary": "Iran war threatens Gulf recovery as U.S. tightens oil sanctions Investing.com",
       "direction": "watch",
-      "response": "หากเงินเฟ้อสูงกว่าคาด ดอลลาร์และยีลด์อาจแข็ง กดดันทองได้ หากต่ำกว่าคาดอาจให้ผลตรงข้าม",
-      "market_reaction": "เป็นผลที่อาจเกิดขึ้นตามเงื่อนไข ยังไม่ยืนยันการเคลื่อนไหวจากข่าวนี้"
+      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
+      "market_reaction": "ข้อมูลราคาเคลื่อนไหวลงในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
     },
     {
-      "id": "AP20261218B",
-      "title": "ติดตามเหตุเรือบรรทุกน้ำมันนอกชายฝั่งจิบูตี",
-      "publisher": "Associated Press",
-      "published": "2026-12-18T10:12:06+00:00",
-      "url": "https://apnews.com/article/fade43a9ffd568495b5039172e8136f8",
-      "snippet": "AP รายงานเหตุเรือบรรทุกน้ำมันในเส้นทางเดินเรือสำคัญใกล้จิบูตี",
-      "summary": "ความเสี่ยงต่อเส้นทางขนส่งน้ำมันอาจเพิ่มความกังวลในตลาด",
+      "id": "N15",
+      "title": "ราคาทองวันนี้ 19 ธ.ค. ประกาศครั้งเดียว! ทะยาน 250 บาท - The Bangkok Insight",
+      "publisher": "The Bangkok Insight",
+      "published": "2026-12-19T02:19:36+00:00",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6VkZ6Q28tLVFrbTdRNGZiWFJaQ1lHem5pSGsyRGIxcWFfNzBOWkp1ZnVycDdQMWQtMjFUZzlwX3N2Z0kyMFRmajZ3c0o0ZVVFTjlLc3JOVU1UVjlWaUc2UDBRRjgtcmE2LWNueXlHUkVCZU9wbTF5TA?oc=5",
+      "snippet": "ราคาทองวันนี้ 19 ธ.ค. ประกาศครั้งเดียว! ทะยาน 250 บาท The Bangkok Insight",
+      "summary": "ราคาทองวันนี้ 19 ธ.ค. ประกาศครั้งเดียว! ทะยาน 250 บาท The Bangkok Insight",
       "direction": "watch",
-      "response": "ความเสี่ยงภูมิรัฐศาสตร์อาจหนุนสินทรัพย์ปลอดภัย แต่ราคาน้ำมันและยีลด์อาจส่งผลสวนทางต่อทอง",
-      "market_reaction": "ยังไม่มีหลักฐานยืนยันผลต่อราคาทองจากเหตุการณ์นี้โดยตรง"
+      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
+      "market_reaction": "ข้อมูลราคาเคลื่อนไหวลงในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
     },
     {
-      "id": "N5",
+      "id": "N6",
       "title": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters",
       "publisher": "Reuters",
-      "published": "2026-12-18T10:07:09+00:00",
+      "published": "2026-12-18T10:04:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
       "snippet": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally Reuters",
       "summary": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally Reuters",
@@ -289,31 +275,31 @@
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวลงในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
     },
     {
+      "id": "N5",
+      "title": "Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets - Investing.com UK",
+      "publisher": "Investing.com UK",
+      "published": "2026-12-18T05:18:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWdJbnhWTy1QWDdhV1NNcDBKR1FzWXpMZkltWTlsOG5VNTZRNklwNFNyMktoc2RtdEF1RFN5UWJiSmlTNjNxRHdVdjZkNTlhRFVTd2pnb2VPdzB2NUVLMXdqQmZsdk1ETWI5Umhpa1MwNVFYMWhNMWx1NTJheTNlNVdieW5XZEJKQ3R6SGNGMjVqSl8xZ0tDTnlrOFEtUUM3OGN1UzBxa0dheWc2Vno0ckZfS0t1VkxTSFZsVnBwcVVLTGVQbHc?oc=5",
+      "snippet": "Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets Investing.com UK",
+      "summary": "Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets Investing.com UK",
+      "direction": "down",
+      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวรายงานราคาทองอ่อนตัว; ตลาดกังวลดอกเบี้ยสูง/ขึ้นดอกเบี้ย · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
+      "market_reaction": "ข้อมูลราคาเคลื่อนไหวลงในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวรายงานราคาทองอ่อนตัว; ตลาดกังวลดอกเบี้ยสูง/ขึ้นดอกเบี้ย"
+    },
+    {
       "id": "N2",
-      "title": "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart - Kitco",
-      "publisher": "Kitco",
-      "published": "2026-12-18T09:45:26+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnU2dTNUduLWh4WmxVQy1ndS1jN01abVlCeTNTMnFMbFdmS1d6TnFCekxTZVlXNGtKdnNRN3plT00yZm5LQmh6Rg?oc=5",
-      "snippet": "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart Kitco",
-      "summary": "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart Kitco",
+      "title": "Gold Price Forecast: XAU/USD sellers keep lurking above $3,700 - FXStreet",
+      "publisher": "FXStreet",
+      "published": "2026-12-18T04:40:16+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcFBUM0tRd3poSVpCeGFEYk52ZWdaTkhkTTVXQ1dkUl9GOG81ZVJHQXhWUUtZTjFaUTJEZWQ1b3hxdGdYYVpseFAyR3A4X0RwR2dLWjFoNWhGSGhHLXNodnUtRFdOM1pKV0xrcERlSTVuUVFJYXRHZThPejVPYmlEUFdmLUh4QURNdWhBMmFiZl94eUVGU3JZNG1vdExMLVBORG1ZbXNtbHI4NEE?oc=5",
+      "snippet": "Gold Price Forecast: XAU/USD sellers keep lurking above $3,700 FXStreet",
+      "summary": "Gold Price Forecast: XAU/USD sellers keep lurking above $3,700 FXStreet",
       "direction": "watch",
       "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวลงในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
     },
     {
-      "id": "N4",
-      "title": "Gold heads for second weekly loss as Fed rate hike bets weigh on bullion - Investing.com India",
-      "publisher": "Investing.com India",
-      "published": "2026-12-18T05:19:21+00:00",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZGdqS0sybFJOWkhIa1d0eTZiR2dZSElkNldzQ0pqNU9ycnVRTy1uUld3bWxBWjRZaTJNUmotWlpyaHNySXZtZ1NBTm9fREZTY2V1bURLRjhGalRWcWF3eW1BR0dnNXBCYlVqZ1VLd3RlLWRNWC1rcEZJd3FhZ29KelFqNGdTeWlvRGU5YUdrNExCYllYd1ZWc2tHMnc4V2tKV3dwVTJKdExpNHNKMXlUcFU5a05ZTmZjeTl5Ui1iX0lKZzFBTGc?oc=5",
-      "snippet": "Gold heads for second weekly loss as Fed rate hike bets weigh on bullion Investing.com India",
-      "summary": "Gold heads for second weekly loss as Fed rate hike bets weigh on bullion Investing.com India",
-      "direction": "down",
-      "response": "ประเมินเบื้องต้นจากพาดหัว: ตลาดกังวลดอกเบี้ยสูง/ขึ้นดอกเบี้ย · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
-      "market_reaction": "ข้อมูลราคาเคลื่อนไหวลงในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · ตลาดกังวลดอกเบี้ยสูง/ขึ้นดอกเบี้ย"
-    },
-    {
-      "id": "N11",
+      "id": "N13",
       "title": "ราคาทองวันนี้ 18 ธ.ค. เปิดตลาดทะยาน 400 บาท ทองแท่งขายออก 59,800 บาท - The Bangkok Insight",
       "publisher": "The Bangkok Insight",
       "published": "2026-12-18T02:29:08+00:00",
@@ -338,6 +324,18 @@
     },
     {
       "id": "N10",
+      "title": "Iran using Gold to keep its economy afloat - FXStreet",
+      "publisher": "FXStreet",
+      "published": "2026-12-17T21:26:07+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMllSS0dmR0otUXFVWVVPTkxTYXRjd25ncGNpZUZMYW1RWHV0TFMtdEUyNmxEWUVaa284Y1lzNnRWTlhZU1R6Qmlia2k2WlhjclBhVXc0dUsxdEdfZWRFdmdQYWl5UXBJQmxvMVI1TEpDekd1LUlXTWlHZzYzQmMwSU5uaFlJeGxQVnQ4cDNLWjU1Zms?oc=5",
+      "snippet": "Iran using Gold to keep its economy afloat FXStreet",
+      "summary": "Iran using Gold to keep its economy afloat FXStreet",
+      "direction": "watch",
+      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
+      "market_reaction": "ข้อมูลราคาเคลื่อนไหวลงในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
+    },
+    {
+      "id": "N12",
       "title": "ราคาทองวันนี้ 17 ธ.ค. เปิดตลาดไม่เปลี่ยนแปลง! ทองแท่งใกล้หลุด 59,000 บาท - The Bangkok Insight",
       "publisher": "The Bangkok Insight",
       "published": "2026-12-17T02:19:50+00:00",
@@ -361,37 +359,13 @@
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวลงในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวรายงานราคาทองอ่อนตัว"
     },
     {
-      "id": "N12",
-      "title": "ราคาทองวันนี้ 16 ธ.ค. เปิดตลาดลดลง 300 บาท ทองแท่งขายออก 59,300 บาท - The Bangkok Insight",
-      "publisher": "The Bangkok Insight",
-      "published": "2026-12-16T02:35:15+00:00",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00RXlMekxOaDQtWXZiaFdTd0R3NW1ub0F2eUZDMzdSNUp1WFJsRXYxOWZrZ3VZRGlJRl9yQS1hM0d3RHJVbDI2ZG9XTmdmSFY3RWtpcUlndTNQQ0trMHdpTF9qRUhRUGZlZnVxVm11QV9uWU1faFpBXw?oc=5",
-      "snippet": "ราคาทองวันนี้ 16 ธ.ค. เปิดตลาดลดลง 300 บาท ทองแท่งขายออก 59,300 บาท The Bangkok Insight",
-      "summary": "ราคาทองวันนี้ 16 ธ.ค. เปิดตลาดลดลง 300 บาท ทองแท่งขายออก 59,300 บาท The Bangkok Insight",
-      "direction": "watch",
-      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
-      "market_reaction": "ข้อมูลราคาเคลื่อนไหวลงในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
-    },
-    {
-      "id": "N6",
-      "title": "Gold gains 1% as US yields ease ahead of inflation data - Kitco",
-      "publisher": "Kitco",
-      "published": "2026-12-15T13:20:52+00:00",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWJ2V2J3OUtXMmJzaHMyckpwbTZkbGU4RDNYaE55OFloUEozbTRhbmRkZ1RIeXB2bXgyTVhjNm9Td3kyUnlJeTBpblNLOGd4SW5FT3lKaG9fZXFsQ21SN2VrZzFWblhPWDd5ekx6bWpJU3VlcTBzeVlxLU02V2VtUEl0M1BwZ1o5ckl6S0tkQjctVHdPSEN0NjlpWGJwd1ZR?oc=5",
-      "snippet": "Gold gains 1% as US yields ease ahead of inflation data Kitco",
-      "summary": "Gold gains 1% as US yields ease ahead of inflation data Kitco",
-      "direction": "up",
-      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวรายงานราคาทองแข็งขึ้น; ผลตอบแทนพันธบัตรลดลงอาจหนุนทอง · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
-      "market_reaction": "ข้อมูลราคาเคลื่อนไหวลงในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวรายงานราคาทองแข็งขึ้น; ผลตอบแทนพันธบัตรลดลงอาจหนุนทอง"
-    },
-    {
-      "id": "N9",
-      "title": "ราคาทองวันนี้ 15 ธ.ค. เปิดตลาดลด 300 บาท ทองแท่งขายออก 59,250 บาท - The Bangkok Insight",
-      "publisher": "The Bangkok Insight",
-      "published": "2026-12-15T02:17:43+00:00",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Iell0ekxVSUl4bWZDZk5LR0lFcFI4cjZtcUJRc1luOGtpc0RYaXdIRGNaYjJHVm9YNnl1N1JaSnp6SmZ2d09UekZYRkR0YWRkTVh4Z1pRa0xkMERHb2xuYlJxeGVtdldILXozQmFVelR5TTFTYzZVSw?oc=5",
-      "snippet": "ราคาทองวันนี้ 15 ธ.ค. เปิดตลาดลด 300 บาท ทองแท่งขายออก 59,250 บาท The Bangkok Insight",
-      "summary": "ราคาทองวันนี้ 15 ธ.ค. เปิดตลาดลด 300 บาท ทองแท่งขายออก 59,250 บาท The Bangkok Insight",
+      "id": "N8",
+      "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais - Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-14T19:18:47+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2pScWsxcFhYVTR4NGN6WGhEODM1N0tlVG5SR1poV3RMYkN2cmEycGdfeVljMWUtRzJNdUJxQjRUdHlsSEJtSUlnY3JXaEEtcmx3YXdzcjNVZTVDU192VmVPX2J0dVhCWTVVNkt4OWhNcEJLN19GdXN4OHRPbWd6QmJYTGIxWjFkVnl0ZS1QV2pPVV9BUzhZVmMwUUpaV1o3TFBEaUJFNHZGbzNXSDFYaFpDONIBuAFBVV95cUxQc3pVcWJCakIyNDFScjBoRUFHbXlMdTlwS3BMeXhaU0xBY29ycTdpMEhtVElUNm1PTWc0UFlreThIQ1dNbDhldThqZXZKZ3FCMEZzcDJ1T2xVQUMzd0FzREpxUkhwOXFaZ3RkM1MzLUVlbS1iZVd1VkhLLThMaXV3eHNGdUdZZV9FbFlBVXVNc3BEbHBKMlgzaGs2ZENYOXBUVUprZ1Rnc3FrUGRDUEVDbVc2OFJCeUpQ?oc=5",
+      "snippet": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais Al Jazeera",
+      "summary": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais Al Jazeera",
       "direction": "watch",
       "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวลงในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
@@ -409,7 +383,7 @@
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวลงในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
     },
     {
-      "id": "N8",
+      "id": "N11",
       "title": "สรุปราคาทองคำ 14 ธ.ค.2569 ปิดตลาด ผันผวน 17 ครั้ง ลบ 350 บาท - Thai PBS",
       "publisher": "Thai PBS",
       "published": "2026-12-14T10:13:37+00:00",
@@ -419,18 +393,41 @@
       "direction": "watch",
       "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
       "market_reaction": "ข้อมูลราคาเคลื่อนไหวลงในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
+    },
+    {
+      "id": "N4",
+      "title": "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
+      "publisher": "FXStreet",
+      "published": "2026-12-14T03:43:49+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMGdiMG0yUWtJY1FUdV9DeXZnbjBTbUg1NjdfbHJuUWUyNkJZY1MxdGUzSE5HNTJkamJpTDBEN3h2NFRuMHhtQ2VmNkktR0V0WnlMMTRuN2pHWGlPOWhnMk9ZMktlMDRDMTBLZmR1Qklvb0ctTURjZXA1VGpld0VEN3VnaWp0MEU4RTA5NUNjZG5yTkI2NmZzZ0dxeG9uYktMcVpuN21ZcENXTC1JZWljMFh5LVpEYl9uckQ4OVRRc09JOXMxakJQcVlNQQ?oc=5",
+      "snippet": "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 FXStreet",
+      "summary": "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 FXStreet",
+      "direction": "watch",
+      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
+      "market_reaction": "ข้อมูลราคาเคลื่อนไหวลงในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
+    },
+    {
+      "id": "N14",
+      "title": "ราคาทองวันนี้ 14 ธ.ค. เปิดตลาดร่วง 300 บาท ทองแท่งขายออก 59,700 บาท - The Bangkok Insight",
+      "publisher": "The Bangkok Insight",
+      "published": "2026-12-14T02:27:16+00:00",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lVE93Mm1KenB5UnBLN2xlOGVJNGtwejA1TmdGc3o2VnNfQ2lSbGtRakM4QmlMejFzNm1QdnVURDhyMDIyV0lLVmlUYURuTmxaTVhId0NfaU5fNGpCWGJtbmRFZzB0RWE0X0xKaWhCSVdHekxUOXNIcA?oc=5",
+      "snippet": "ราคาทองวันนี้ 14 ธ.ค. เปิดตลาดร่วง 300 บาท ทองแท่งขายออก 59,700 บาท The Bangkok Insight",
+      "summary": "ราคาทองวันนี้ 14 ธ.ค. เปิดตลาดร่วง 300 บาท ทองแท่งขายออก 59,700 บาท The Bangkok Insight",
+      "direction": "watch",
+      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
+      "market_reaction": "ข้อมูลราคาเคลื่อนไหวลงในวันเดียวกัน แต่ไม่ยืนยันว่าเกิดจากข่าวนี้ · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
     }
   ],
   "hot_news": [],
-  "news_updated_at": "2026-12-19T17:09:27.533Z",
-  "news_candidates": 12,
+  "news_updated_at": "2026-12-20T15:36:12.480624+00:00",
+  "news_candidates": 15,
   "ai_updated_at": "2026-12-09T01:15:46.595579+00:00",
   "status": {
-    "technical": "stale",
+    "technical": "ok",
     "news": "rss_headline_heuristic",
-    "ai": "preserved_morning_analysis",
-    "live_quote": "ok"
+    "ai": "preserved_morning_analysis"
   },
-  "news_source_note": "ตรวจเพิ่มข่าว AP ที่เผยแพร่ 18 ธ.ค. ตามเวลาต้นทาง · ราคาและแท่งเทคนิคยังใช้เวลาที่ระบุในข้อมูลเดิม เนื่องจากตลาดปิดสุดสัปดาห์และรอบประมวลผลตามกำหนดยังไม่สำเร็จ",
-  "generated_at_bangkok": "2026-12-18T22:23:13.815675+07:00"
+  "news_source_note": "พาดหัว/ข้อความย่อจาก Google News RSS; หากไม่มี API key จะประเมินทิศทางด้วยกฎคำสำคัญเบื้องต้น ไม่ใช่การอ่านบทความเต็ม และไม่ยืนยันว่าเป็นสาเหตุของราคา",
+  "generated_at_bangkok": "2026-12-20T22:36:09.853437+07:00"
 }
