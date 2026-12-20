@@ -438,7 +438,8 @@
   "status": {
     "technical": "stale",
     "news": "rss_headline_heuristic",
-    "ai": "preserved_morning_analysis"
+    "ai": "preserved_morning_analysis",
+    "live_quote": "ok"
   },
   "news_source_note": "ตรวจเพิ่มข่าว AP วันที่ 20 ธ.ค. · แท่งเทคนิคล่าสุด 17 ธ.ค. ยังไม่มีแท่งปิด 18 ธ.ค. จากแหล่งเดิม จึงคงแนวรับ–ต้านเดิมไว้ · Spot ล่าสุดเป็นราคาปิด 18 ธ.ค.",
   "generated_at_bangkok": "2026-12-20T22:36:09.853437+07:00"
