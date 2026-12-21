@@ -12,15 +12,15 @@
     "fx_source": "Frankfurter · อัตราอ้างอิงรายวัน USD/THB"
   },
   "technical": {
-    "spot": 3660.64,
-    "fx_usd_thb": 34.156,
-    "estimated_thb_per_baht": 59150,
-    "daily_change_pct": 0.08,
+    "spot": 3652.41,
+    "fx_usd_thb": 34.168,
+    "estimated_thb_per_baht": 59000,
+    "daily_change_pct": -0.15,
     "indicators": {
       "ema20": 3683.2,
       "ema50": 3661.16,
       "ema200": null,
-      "ema_reading": "Spot อยู่ใต้ EMA20 และใกล้ EMA50; EMA200 ไม่มีข้อมูลเพียงพอ",
+      "ema_reading": "Spot อยู่ใต้ EMA20/50; EMA200 ไม่มีข้อมูลเพียงพอ",
       "rsi14": 50.3,
       "rsi_reading": "โมเมนตัมไม่สุดโต่ง; ต่ำกว่า 50 เอนอ่อน เหนือ 50 เอนแข็ง",
       "macd": 12.36,
@@ -57,8 +57,8 @@
         "high": 3744.02
       },
       {
-        "low": 3740.66,
-        "high": 3775.8
+        "low": 3732.43,
+        "high": 3767.57
       }
     ],
     "last_closed_bar": {
@@ -68,10 +68,11 @@
       "low": 3628.185,
       "close": 3657.8833
     },
-    "source": "GoldPrice.dev · XAU/USD Spot และ OHLC รายวัน + Frankfurter USD/THB รายวัน",
+    "source": "GoldPrice.dev · XAU/USD Spot และ OHLC รายวันปิดแล้ว 18 ธ.ค. + Frankfurter USD/THB รายวัน",
     "method": "Pivot swing 2 แท่งซ้าย/ขวา จัดกลุ่มระดับใกล้กันร่วมกับ high/low 10 วันและ ATR(14; ใช้ข้อมูล 14 แท่ง); SMA20 ใช้ข้อมูล 20 แท่ง; ราคาไทยประมาณการจาก Spot × USD/THB × 0.47296",
-    "quote_updated": "2026-12-21T02:20:00Z",
-    "fx_reference_date": "2026-12-21"
+    "quote_updated": "2026-12-21T07:35:00.566993+00:00",
+    "fx_reference_date": "2026-12-21",
+    "levels_updated_at": "2026-12-21T15:10:30.940Z"
   },
   "daily_bars": [
     {
@@ -246,6 +247,30 @@
   ],
   "news": [
     {
+      "id": "AX20261221",
+      "title": "ตลาดน้ำมันช่วงวันหยุดยังมีความไม่แน่นอน",
+      "publisher": "Axios",
+      "published": "2026-12-21T14:54:00Z",
+      "url": "https://www.axios.com/2026/12/21/holiday-oil-surplus",
+      "snippet": "Axios รายงานมุมมองอุปทานน้ำมันช่วงปลายปี",
+      "summary": "ความเสี่ยงพลังงานอาจกระทบเงินเฟ้อและความต้องการสินทรัพย์ปลอดภัย",
+      "direction": "watch",
+      "response": "ผลต่อทองขึ้นกับการเปลี่ยนแปลงของน้ำมัน ยีลด์ และดอลลาร์",
+      "market_reaction": "ยังยืนยันผลต่อราคาทองโดยตรงไม่ได้"
+    },
+    {
+      "id": "RE20261221",
+      "title": "ทองฟื้นช่วงต้นวันจันทร์ ตลาดรอตัวเลขเงินเฟ้อสหรัฐฯ",
+      "publisher": "Reuters via MarketScreener",
+      "published": "2026-12-21T02:18:00Z",
+      "url": "https://uk.marketscreener.com/news/gold-rises-on-softer-dollar-ahead-of-key-us-inflation-data-ce7850d2de8ff72d",
+      "snippet": "Reuters รายงานทองได้แรงหนุนจากดอลลาร์อ่อนช่วงต้นวัน",
+      "summary": "ตลาดรอข้อมูล PCE สหรัฐฯ เพื่อประเมินดอกเบี้ย",
+      "direction": "mixed",
+      "response": "ดอลลาร์อ่อนอาจหนุนทอง แต่ข้อมูลเงินเฟ้ออาจเปลี่ยนมุมมองดอกเบี้ย",
+      "market_reaction": "เป็นรายงานช่วงเช้า ราคาช่วงหลังอาจเปลี่ยนไป"
+    },
+    {
       "id": "AP20261220",
       "title": "อิรักรายงานเหตุเรือบรรทุกน้ำมันในน่านน้ำของตน",
       "publisher": "Associated Press",
@@ -283,7 +308,7 @@
     }
   ],
   "hot_news": [],
-  "news_updated_at": "2026-12-21T05:20:21.637Z",
+  "news_updated_at": "2026-12-21T15:10:30.940Z",
   "news_candidates": 0,
   "ai_updated_at": "2026-12-21T05:20:21.637Z",
   "status": {
@@ -292,6 +317,6 @@
     "ai": "rules_based_no_api_key",
     "live_quote": "ok"
   },
-  "news_source_note": "ตรวจต้นทาง AP และ Fed · Spot: goldprice.dev/prices/xau-usd ณ 09:20 น. · FX: Frankfurter รายวัน · ราคาสมาคมฯ จากแหล่งรอง thaigoldtracker.com ณ 11:48 น.",
+  "news_source_note": "ตรวจข่าว Reuters และ Axios 21 ธ.ค. · Spot ที่ใช้คำนวณสังเกต 21:35 น. · USD/THB 34.168 อ้างอิงรายวัน · ราคาสมาคมฯ จาก thaigoldtracker.com เวลา 17:17 น. รับซื้อ 58,900 ขายออก 59,100; ตรวจต้นทางก่อนซื้อขาย",
   "generated_at_bangkok": "2026-12-21T08:35:55.598313+07:00"
 }
