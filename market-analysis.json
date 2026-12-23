@@ -247,6 +247,42 @@
   ],
   "news": [
     {
+      "id": "BEA20261223",
+      "title": "PCE สหรัฐฯ เดือนพฤศจิกายนเพิ่ม 3.8% จากปีก่อน",
+      "publisher": "U.S. BEA",
+      "published": "2026-12-23T13:30:00Z",
+      "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "snippet": "BEA รายงาน PCE 3.8% ต่อปี และ Core PCE 3.4%",
+      "summary": "เงินเฟ้อยังสูงกว่าเป้าหมาย Fed",
+      "direction": "watch",
+      "response": "อาจหนุนคาดการณ์ดอกเบี้ยสูงและกดทอง",
+      "market_reaction": "ไม่ยืนยันผลราคาจากข้อมูลเดียว"
+    },
+    {
+      "id": "RE20261223",
+      "title": "ทองอ่อนลงหลังข้อมูลสหรัฐฯ หนุนมุมมองดอกเบี้ยสูง",
+      "publisher": "Reuters via MarketScreener",
+      "published": "2026-12-23T09:43:00Z",
+      "url": "https://www.marketscreener.com/news/gold-edges-higher-as-oil-prices-ease-us-inflation-data-eyed-ce7959dadd8ff620",
+      "snippet": "รายงานปรับปรุง 14:43 UTC",
+      "summary": "Reuters รายงานแรงกดดันจากความคาดหวังดอกเบี้ย",
+      "direction": "down",
+      "response": "ดอกเบี้ยสูงเพิ่มต้นทุนค่าเสียโอกาสของทอง",
+      "market_reaction": "เป็นคำอธิบายตลาด ณ เวลารายงาน"
+    },
+    {
+      "id": "REOIL20261223",
+      "title": "น้ำมันอ่อนลงหลังถ้อยแถลงเรื่องอิหร่าน",
+      "publisher": "Reuters via MarketScreener",
+      "published": "2026-12-23",
+      "url": "https://uk.marketscreener.com/news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-ce7959dadb8fff25",
+      "snippet": "รายงานวันที่ 23 ธ.ค. ไม่ระบุเวลาที่ตรวจสอบได้",
+      "summary": "ความเสี่ยงพลังงานลดลงบางส่วน",
+      "direction": "watch",
+      "response": "น้ำมันอ่อนอาจลดแรงกังวลเงินเฟ้อ แต่ความเสี่ยงยังไม่หมด",
+      "market_reaction": "ยังยืนยันผลต่อทองโดยตรงไม่ได้"
+    },
+    {
       "id": "AP20261222C",
       "title": "ความเชื่อมั่นผู้บริโภคสหรัฐฯ ลดลง ท่ามกลางกังวลเรื่องงานและเงินเฟ้อ",
       "publisher": "Associated Press",
@@ -344,7 +380,7 @@
     }
   ],
   "hot_news": [],
-  "news_updated_at": "2026-12-22T18:34:37.077Z",
+  "news_updated_at": "2026-12-23T17:23:30.391Z",
   "news_candidates": 0,
   "ai_updated_at": "2026-12-21T05:20:21.637Z",
   "status": {
@@ -353,6 +389,6 @@
     "ai": "rules_based_no_api_key",
     "live_quote": "ok"
   },
-  "news_source_note": "ตรวจข่าว AP และ FXStreet วันที่ 22 ธ.ค. · แท่งเทคนิคล่าสุด 18 ธ.ค. ยังขาดแท่งปิด 21–22 ธ.ค. จึงคงแนวเดิม · Spot บอร์ด 01:05 น. 23 ธ.ค. · USD/THB 34.139 อ้างอิงรายวัน 22 ธ.ค. · สมาคมฯ จาก ThaiGoldTracker เวลา 17:10 น. 22 ธ.ค. รับซื้อ 57,850 ขายออก 58,050 โปรดตรวจต้นทาง",
+  "news_source_note": "ตรวจข่าว 23 ธ.ค. จาก BEA และ Reuters · Spot GoldPrice.dev $3,577.41 ณ 23 ธ.ค. 23:20 น. (ล่าช้า) · ฟีดบอร์ด $3,605.78 ณ 17:27 น. · USD/THB 34.10 อ้างอิงรายวัน 23 ธ.ค. · สมาคมฯ จาก ThaiGoldTracker รับซื้อ 58,000 ขายออก 58,200 เวลา 15:26 น. 23 ธ.ค. · แนวรับต้านเดิมใช้แท่ง 18 ธ.ค. ยังไม่มีแท่ง OHLC ใหม่ครบ",
   "generated_at_bangkok": "2026-12-21T08:35:55.598313+07:00"
 }
