@@ -3,10 +3,10 @@
   "attempted_at": "2026-12-25T15:38:52.841003+00:00",
   "slot": "22:00",
   "live_quote": {
-    "spot": 3639.8,
+    "spot": 3639.67,
     "fx_usd_thb": 33.996,
     "estimated_thb_per_baht": 58500,
-    "quote_updated": "2026-12-25T15:23:00.763197+00:00",
+    "quote_updated": "2026-12-25T20:14:00.624453+00:00",
     "fx_reference_date": "2026-12-25",
     "spot_source": "GoldPrice.dev · XAU/USD Spot",
     "fx_source": "Frankfurter · อัตราอ้างอิงรายวัน USD/THB"
@@ -514,7 +514,8 @@
   "status": {
     "technical": "ok",
     "news": "rss_headline_heuristic",
-    "ai": "preserved_morning_analysis"
+    "ai": "preserved_morning_analysis",
+    "live_quote": "ok"
   },
   "news_source_note": "รอบ 22:00 สำเร็จ · เพิ่มข่าว AP 25 ธ.ค. 11:34 น. · Spot หน้า GoldPrice.dev $3,639.67 ณ 26 ธ.ค. 00:10 น. (ล่าช้า) · FX 33.996 อ้างอิงรายวัน 25 ธ.ค. · สมาคมฯ จาก ThaiGoldTracker ล่าสุด 25 ธ.ค. 09:02 น. รับซื้อ 58,300 ขายออก 58,500 · ตลาดวันหยุด แท่งปิดล่าสุด 24 ธ.ค.",
   "generated_at_bangkok": "2026-12-25T22:38:52.841003+07:00"
