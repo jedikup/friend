@@ -253,6 +253,18 @@
   ],
   "news": [
     {
+      "id": "AP20261225",
+      "title": "ตลาดเอเชียเบาบางช่วงคริสต์มาส น้ำมันอ่อนช่วยจำกัดยีลด์",
+      "publisher": "Associated Press",
+      "published": "2026-12-25T04:34:03Z",
+      "url": "https://apnews.com/article/479c58d8cc02b7e8fdba1d3caa8e09d1",
+      "snippet": "AP รายงานตลาดหลายแห่งปิดช่วงวันหยุดและน้ำมันอ่อนลง",
+      "summary": "ยีลด์ทรงตัวในตลาดที่ซื้อขายเบาบาง",
+      "direction": "watch",
+      "response": "น้ำมันอ่อนอาจลดความกังวลเงินเฟ้อและช่วยทองผ่านยีลด์",
+      "market_reaction": "ยังไม่ยืนยันผลโดยตรงต่อทองในช่วงตลาดวันหยุด"
+    },
+    {
       "id": "N60",
       "title": "ราคา \"ทองคำ\" วันนี้ -150 บาท \"ทองแท่ง\" ขายออก 58,500 บาท - Thai PBS",
       "publisher": "Thai PBS",
@@ -479,18 +491,6 @@
       "direction": "watch",
       "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
       "market_reaction": "ข้อมูลราคาใกล้ทรงตัวใน snapshot · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
-    },
-    {
-      "id": "N33",
-      "title": "United States Dollar Index regains ground ahead of US PCE inflation data - FXStreet",
-      "publisher": "FXStreet",
-      "published": "2026-12-23T11:41:36+00:00",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaUdKZlNSUGZmdFp4YXc5c2w3R2dGWnN2cDJlQ1JnTnRwTmU1VDNDNWRBSVhIOGVKbW9Xa1ZvM1NZeVNiTkZ4R1YtZzFKdkJGdHlvLVUzYVBBYXdoc1g4bkJOYzNJUWVvWk5jeWhmWm9SaUNHOE5JTjZjcGVHODJ6QVhKdWpNTzE4Y0JWSDk1VHhka2IwYW9mQ2xRbElsNVhiaFRMMDllbnpIdThEMkxBU1dZS296Zw?oc=5",
-      "snippet": "United States Dollar Index regains ground ahead of US PCE inflation data FXStreet",
-      "summary": "United States Dollar Index regains ground ahead of US PCE inflation data FXStreet",
-      "direction": "watch",
-      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
-      "market_reaction": "ข้อมูลราคาใกล้ทรงตัวใน snapshot · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
     }
   ],
   "hot_news": [
@@ -508,7 +508,7 @@
       "hot_reason": "คัดจากคำในพาดหัว: กล่าวถึงราคาทอง + ดอกเบี้ย/ยีลด์ + น้ำมัน/เงินเฟ้อ"
     }
   ],
-  "news_updated_at": "2026-12-25T15:38:55.569049+00:00",
+  "news_updated_at": "2026-12-25T19:18:21.082Z",
   "news_candidates": 40,
   "ai_updated_at": "2026-12-25T01:37:47.965496+00:00",
   "status": {
@@ -516,6 +516,6 @@
     "news": "rss_headline_heuristic",
     "ai": "preserved_morning_analysis"
   },
-  "news_source_note": "พาดหัว/ข้อความย่อจาก Google News RSS; หากไม่มี API key จะประเมินทิศทางด้วยกฎคำสำคัญเบื้องต้น ไม่ใช่การอ่านบทความเต็ม และไม่ยืนยันว่าเป็นสาเหตุของราคา",
+  "news_source_note": "รอบ 22:00 สำเร็จ · เพิ่มข่าว AP 25 ธ.ค. 11:34 น. · Spot หน้า GoldPrice.dev $3,639.67 ณ 26 ธ.ค. 00:10 น. (ล่าช้า) · FX 33.996 อ้างอิงรายวัน 25 ธ.ค. · สมาคมฯ จาก ThaiGoldTracker ล่าสุด 25 ธ.ค. 09:02 น. รับซื้อ 58,300 ขายออก 58,500 · ตลาดวันหยุด แท่งปิดล่าสุด 24 ธ.ค.",
   "generated_at_bangkok": "2026-12-25T22:38:52.841003+07:00"
 }
