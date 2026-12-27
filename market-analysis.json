@@ -239,6 +239,18 @@
   ],
   "news": [
     {
+      "id": "AP20261227",
+      "title": "ติดตามความตึงเครียดในเลบานอนและภูมิภาค",
+      "publisher": "Associated Press",
+      "published": "2026-12-27T09:55:58Z",
+      "url": "https://apnews.com/article/06b9ffa293c44917b64384025629e09f",
+      "snippet": "AP รายงานสถานการณ์การเมืองและความตึงเครียดในภูมิภาค",
+      "summary": "ความเสี่ยงภูมิรัฐศาสตร์ยังเป็นปัจจัยเฝ้าระวัง",
+      "direction": "watch",
+      "response": "หากความเสี่ยงเพิ่ม ความต้องการสินทรัพย์ปลอดภัยอาจเพิ่ม แต่ผลต่อทองขึ้นกับดอลลาร์และยีลด์ด้วย",
+      "market_reaction": "ตลาดสุดสัปดาห์ยังไม่มีหลักฐานยืนยันผลต่อราคาทองจากข่าวนี้"
+    },
+    {
       "id": "N64",
       "title": "ราคาทองวันนี้ 26 ธ.ค. ประกาศครั้งเดียว! ราคาไม่เปลี่ยน ทองแท่งขายออก 58,500 บาท - The Bangkok Insight",
       "publisher": "The Bangkok Insight",
@@ -465,18 +477,6 @@
       "direction": "watch",
       "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
       "market_reaction": "ข้อมูลราคาใกล้ทรงตัวใน snapshot · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
-    },
-    {
-      "id": "N8",
-      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows - CNBC",
-      "publisher": "CNBC",
-      "published": "2026-12-23T13:33:39+00:00",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvcnJZY29OZ3RxWlVxR0xuc0hLRDNTSHdoalQ1MDBncVpMX01xcHJ2ZzNkZXdXcmJRTDMzanN3b1R3ZXhDY1hYRVlyMXh1NzdtUE13NVNuYldVLU14OWZEZ3RsVEVwc0JiSC1j0gFwQVVfeXFMUEk2bXd4ZC1ibFplZjlXWWZBUmVrbllCR1NFSHhOVlRRMXZjYUg2bWpQbEVxbUVVZGNCNXZVZjN1blZDVmI5a256U0Zaa3RpQmtDTGlnNXpjTjBGX1ZXSm1JbEpOU3Vsc2hxd3RSdVp4YQ?oc=5",
-      "snippet": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows CNBC",
-      "summary": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows CNBC",
-      "direction": "watch",
-      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
-      "market_reaction": "ข้อมูลราคาใกล้ทรงตัวใน snapshot · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
     }
   ],
   "hot_news": [
@@ -507,15 +507,15 @@
       "hot_reason": "คัดจากคำในพาดหัว: กล่าวถึงราคาทอง + น้ำมัน/เงินเฟ้อ + ภูมิรัฐศาสตร์"
     }
   ],
-  "news_updated_at": "2026-12-27T01:39:24.431586+00:00",
+  "news_updated_at": "2026-12-27T15:14:49.399Z",
   "news_candidates": 40,
   "ai_updated_at": "2026-12-27T01:39:24.431586+00:00",
   "status": {
     "technical": "ok",
-    "news": "rss_headline_heuristic",
+    "news": "source_review",
     "ai": "rules_based_no_api_key",
     "live_quote": "ok"
   },
-  "news_source_note": "พาดหัว/ข้อความย่อจาก Google News RSS; หากไม่มี API key จะประเมินทิศทางด้วยกฎคำสำคัญเบื้องต้น ไม่ใช่การอ่านบทความเต็ม และไม่ยืนยันว่าเป็นสาเหตุของราคา",
+  "news_source_note": "ตรวจข่าว AP 27 ธ.ค. 16:55 น. · Spot GoldPrice.dev $3,639.67 ณ 26 ธ.ค. 05:08 น. (ล่าช้า) · USD/THB อ้างอิงบอร์ด 33.994 · ราคาสมาคมฯ จาก ThaiGoldTracker 25 ธ.ค. 09:02 น. รับซื้อ 58,300 ขายออก 58,500 · แนวรับต้านใช้แท่งปิดล่าสุด 24 ธ.ค. ช่วงวันหยุด",
   "generated_at_bangkok": "2026-12-27T08:39:21.417981+07:00"
 }
