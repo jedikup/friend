@@ -3,10 +3,10 @@
   "attempted_at": "2026-12-27T01:39:21.417981+00:00",
   "slot": "08:00",
   "live_quote": {
-    "spot": 3547.82,
-    "fx_usd_thb": 34.022,
-    "estimated_thb_per_baht": 57100,
-    "quote_updated": "2026-12-29T18:49:00.872237+00:00",
+    "spot": 3542.54,
+    "fx_usd_thb": 34.017,
+    "estimated_thb_per_baht": 57000,
+    "quote_updated": "2026-12-29T21:32:00.586876+00:00",
     "fx_reference_date": "2026-12-29",
     "spot_source": "GoldPrice.dev · XAU/USD Spot",
     "fx_source": "Frankfurter · อัตราอ้างอิงรายวัน USD/THB"
