@@ -12,9 +12,9 @@
     "fx_source": "Frankfurter · อัตราอ้างอิงรายวัน USD/THB"
   },
   "technical": {
-    "spot": 3611,
-    "fx_usd_thb": 34.08,
-    "estimated_thb_per_baht": 58200,
+    "spot": 3546.93,
+    "fx_usd_thb": 33.986,
+    "estimated_thb_per_baht": 57000,
     "daily_change_pct": -0.79,
     "indicators": {
       "ema20": 3663.39,
@@ -37,28 +37,25 @@
     },
     "atr14": 80.46,
     "atr_period": 14,
-    "sma20": 3687.22,
+    "sma20": 3682.53,
     "sma_period": 20,
     "ema50": 3653.29,
-    "trend": "ต่ำกว่า SMA20 ของราคาปิด",
+    "trend": "Spot อ้างอิงต่ำกว่าค่าเฉลี่ยราคาปิด 20 ค่า",
     "support": [
       {
-        "low": 3587,
-        "high": 3615
+        "low": 3539.37,
+        "high": 3540.83
       },
-      {
-        "low": 3531,
-        "high": 3548
-      }
+      null
     ],
     "resistance": [
       {
-        "low": 3622,
-        "high": 3640
+        "low": 3551.34,
+        "high": 3576.57
       },
       {
-        "low": 3645,
-        "high": 3662
+        "low": 3595.28,
+        "high": 3624.76
       }
     ],
     "last_closed_bar": {
@@ -68,11 +65,11 @@
       "low": 3606.888,
       "close": 3638.2754
     },
-    "source": "GoldPrice.dev ราคาปิดรายวันถึง 25 ธ.ค. + ราคาอ้างอิง Spot/FX ในประกาศสมาคมฯ จาก rakatong.com เวลา 11:45 น.",
-    "method": "แนวเบื้องต้นจากจุดต่ำ/สูงของราคาปิด 2 วันซ้ายขวา จัดกลุ่มใกล้กัน เผื่อช่วงราว $8 จากค่ากลางการเปลี่ยนแปลงราคาปิด (ไม่ใช้ ATR ใหม่) · ATR และอินดิเคเตอร์เดิมยังอ้างแท่ง OHLC ถึง 24 ธ.ค. · ราคาไทยประมาณ Spot × USD/THB × 0.47296",
-    "quote_updated": "2026-12-28T04:45:00Z",
-    "fx_reference_date": "2026-12-28",
-    "levels_updated_at": "2026-12-28T15:14:15.948Z"
+    "source": "Reuters ผ่าน MarketScreener (Spot 14:50 UTC) · GoldPrice.dev ราคาปิดถึง 29 ธ.ค. · Frankfurter USD/THB รายวัน 30 ธ.ค.",
+    "method": "แนวเฝ้าระวังเบื้องต้นจากกลุ่มราคาปิดย้อนหลัง 30 ค่า แยกเหนือ/ใต้ Spot อ้างอิง รวมค่าห่างกันไม่เกิน $15 และช่วงกว้างไม่เกิน $35; ไม่มีราคาปิดต่ำกว่านี้ในชุดข้อมูล จึงไม่แสดงแนวรับถัดไป ไม่ใช่แนวจาก OHLC/ATR ใหม่ · อินดิเคเตอร์เดิมจากแท่ง OHLC ถึง 24 ธ.ค. · ทองไทยประมาณ Spot × USD/THB × 0.47296",
+    "quote_updated": "2026-12-30T14:50:00Z",
+    "fx_reference_date": "2026-12-30",
+    "levels_updated_at": "2026-12-30T17:29:39.000Z"
   },
   "daily_bars": [
     {
@@ -239,6 +236,44 @@
     "ตรวจราคาสมาคมฯ และ USD/THB ล่าสุดก่อนส่งคำสั่ง · แนวชุดนี้ใช้ราคาปิดรายวัน ยังไม่มี OHLC ใหม่ครบสำหรับ ATR"
   ],
   "news": [
+    {
+      "id": "RE20261230gold",
+      "title": "ทองใกล้จุดต่ำรอบเดือน ตลาดรอรายงานประชุม Fed",
+      "publisher": "Reuters via MarketScreener",
+      "published": "2026-12-30T15:28:00Z",
+      "url": "https://sa.marketscreener.com/news/gold-nears-one-month-low-as-dollar-firms-ahead-of-fed-minutes-ce7959d8d18ef22c",
+      "snippet": "Reuters รายงาน Spot $3,546.93 ณ 14:50 UTC หลังแตะ $3,521.17 ในช่วงก่อนหน้า",
+      "summary": "ดอลลาร์แข็งและความคาดหวังดอกเบี้ยสูงกดดันทอง ตลาดรอรายงานประชุม Fed",
+      "direction": "down",
+      "response": "ดอลลาร์แข็งหรือดอกเบี้ยสูงต่ออาจกดดันทอง",
+      "market_reaction": "Spot ฟื้นเล็กน้อยจากจุดต่ำในรายงาน ไม่ใช่ราคาสด",
+      "hot_reason": "ข่าวเกี่ยวกับทองและปัจจัยดอกเบี้ยโดยตรง"
+    },
+    {
+      "id": "AP20261230geo",
+      "title": "เรือถูกโจมตีนอกชายฝั่ง UAE ท่ามกลางความตึงเครียดในภูมิภาค",
+      "publisher": "Associated Press",
+      "published": "2026-12-30T10:12:16Z",
+      "url": "https://apnews.com/article/3f071bcb9d946e62e5ffb7f6c6fe8bad",
+      "snippet": "AP อ้างหน่วยเฝ้าระวังทางทะเลอังกฤษว่าเรือเกิดไฟไหม้หลังถูกวัตถุพุ่งชน",
+      "summary": "ติดตามความเสี่ยงต่อเส้นทางพลังงานและความต้องการสินทรัพย์ปลอดภัย",
+      "direction": "watch",
+      "response": "ความเสี่ยงเพิ่มอาจหนุนทอง แต่ดอลลาร์และยีลด์อาจหักล้าง",
+      "market_reaction": "ยังไม่ยืนยันผลโดยตรงต่อราคาทอง",
+      "hot_reason": "ความเสี่ยงภูมิรัฐศาสตร์เกี่ยวข้องกับเส้นทางพลังงาน"
+    },
+    {
+      "id": "AP20261230stocks",
+      "title": "หุ้นสหรัฐฯ อ่อนตัวก่อนรายงานประชุม Fed",
+      "publisher": "Associated Press",
+      "published": "2026-12-30T05:10:01Z",
+      "url": "https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad",
+      "snippet": "AP รายงานตลาดหุ้นสหรัฐฯ อ่อนตัวต่อเนื่องในช่วงท้ายปีและตลาดจับตาทิศทางดอกเบี้ย",
+      "summary": "การคาดการณ์ดอกเบี้ยและบรรยากาศเสี่ยงมีผลต่อสินทรัพย์ปลอดภัย",
+      "direction": "watch",
+      "response": "หุ้นอ่อนอาจหนุนความต้องการทอง แต่ดอกเบี้ยสูงเป็นแรงต้าน",
+      "market_reaction": "ไม่ยืนยันว่าการลงของหุ้นทำให้ทองขยับ"
+    },
     {
       "id": "RE20261228",
       "title": "ทองอ่อนช่วงเช้า ตลาดจับตาดอกเบี้ย Fed",
@@ -442,73 +477,49 @@
       "direction": "watch",
       "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
       "market_reaction": "ข้อมูลราคาใกล้ทรงตัวใน snapshot · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
-    },
-    {
-      "id": "N11",
-      "title": "US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2% - Bloomberg.com",
-      "publisher": "Bloomberg.com",
-      "published": "2026-12-23T15:54:53+00:00",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDBqa0pNb2hsZFY2bDVBdUEwMzRqWmFoSkhwNHdWclFHaUJHV3drUl9pN1BjZzl2cDI5dmVncWJuaXJUV1BudXdJdkk2T3lFUlAxWWxhVXVQTzJjU1NDMXFoamhUeTBVMnp1Umc1SHVGWUxvcVZrZGJiWmlEdEFTRGR3cUtjRmNRZnl2eHVkZmdnektFSHVWRG16WnFTS2FiLWxkc3Q1SE8tWFpwY0E?oc=5",
-      "snippet": "US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2% Bloomberg.com",
-      "summary": "US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2% Bloomberg.com",
-      "direction": "watch",
-      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
-      "market_reaction": "ข้อมูลราคาใกล้ทรงตัวใน snapshot · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
-    },
-    {
-      "id": "N33",
-      "title": "Japanese Yen nears 162.00 as US PCE data keeps January Fed rate hike in play - FXStreet",
-      "publisher": "FXStreet",
-      "published": "2026-12-23T15:31:07+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYWdzWFQxZDI3REdsWkhKTFRPLTBCaXh4YlZTV2loa0Q1UmhheFJYRHU4WkMzMWhJSl9EZlZCOXZjRVF2QUh3STZrRFNqcE91OHc4MjdWSkNDcS16Z0tDVFp5SjR4c293cU5pM0MtRWQ4RDJPSkExdjYwY2daMTVEVFRpcFRBZ2d1ZWF3VFlEenNjU2dGWGFuaXlPVFRUV2VCblBXWHVjTW5pSWhibWJjX0ZSell3cFZYYVE?oc=5",
-      "snippet": "Japanese Yen nears 162.00 as US PCE data keeps January Fed rate hike in play FXStreet",
-      "summary": "Japanese Yen nears 162.00 as US PCE data keeps January Fed rate hike in play FXStreet",
-      "direction": "down",
-      "response": "ประเมินเบื้องต้นจากพาดหัว: ตลาดกังวลดอกเบี้ยสูง/ขึ้นดอกเบี้ย · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
-      "market_reaction": "ข้อมูลราคาใกล้ทรงตัวใน snapshot · ตลาดกังวลดอกเบี้ยสูง/ขึ้นดอกเบี้ย"
-    },
-    {
-      "id": "N3",
-      "title": "Gold slides below $3,600 as US PCE data keeps Fed rate hike expectations intact - FXStreet",
-      "publisher": "FXStreet",
-      "published": "2026-12-23T14:10:55+00:00",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVTVhanZ1Sks4d3RzNWNuMmtaT216NHhmWTBYd3ZLMzY4UGFjZkd0dE5EellLX3c0UjVma1k2NW1mNXA5bThpYVkwOWRjcnlNSG1yelEtcWhlLVBxdTIxWmV0SkstQ0hlSGhiZGtiYzZvZHY5U3pYMFY2aEhKSDZiSk5SOHFodDJsRHhzS3UwcWw5bXFFUGt1Z3ZEbFhGR1JNX3RyYQ?oc=5",
-      "snippet": "Gold slides below $3,600 as US PCE data keeps Fed rate hike expectations intact FXStreet",
-      "summary": "Gold slides below $3,600 as US PCE data keeps Fed rate hike expectations intact FXStreet",
-      "direction": "down",
-      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวรายงานราคาทองอ่อนตัว; ตลาดกังวลดอกเบี้ยสูง/ขึ้นดอกเบี้ย · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
-      "market_reaction": "ข้อมูลราคาใกล้ทรงตัวใน snapshot · พาดหัวรายงานราคาทองอ่อนตัว; ตลาดกังวลดอกเบี้ยสูง/ขึ้นดอกเบี้ย"
     }
   ],
   "hot_news": [
     {
-      "id": "N26",
-      "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
-      "publisher": "Bloomberg.com",
-      "published": "2026-12-24T18:56:41+00:00",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
-      "snippet": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path Bloomberg.com",
-      "summary": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path Bloomberg.com",
-      "direction": "up",
-      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวรายงานราคาทองแข็งขึ้น · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
-      "market_reaction": "ข้อมูลราคาใกล้ทรงตัวใน snapshot · พาดหัวรายงานราคาทองแข็งขึ้น",
-      "hot_reason": "คัดจากคำในพาดหัว: กล่าวถึงราคาทอง + ดอกเบี้ย/ยีลด์ + น้ำมัน/เงินเฟ้อ"
+      "id": "RE20261230gold",
+      "title": "ทองใกล้จุดต่ำรอบเดือน ตลาดรอรายงานประชุม Fed",
+      "publisher": "Reuters via MarketScreener",
+      "published": "2026-12-30T15:28:00Z",
+      "url": "https://sa.marketscreener.com/news/gold-nears-one-month-low-as-dollar-firms-ahead-of-fed-minutes-ce7959d8d18ef22c",
+      "snippet": "Reuters รายงาน Spot $3,546.93 ณ 14:50 UTC หลังแตะ $3,521.17 ในช่วงก่อนหน้า",
+      "summary": "ดอลลาร์แข็งและความคาดหวังดอกเบี้ยสูงกดดันทอง ตลาดรอรายงานประชุม Fed",
+      "direction": "down",
+      "response": "ดอลลาร์แข็งหรือดอกเบี้ยสูงต่ออาจกดดันทอง",
+      "market_reaction": "Spot ฟื้นเล็กน้อยจากจุดต่ำในรายงาน ไม่ใช่ราคาสด",
+      "hot_reason": "ข่าวเกี่ยวกับทองและปัจจัยดอกเบี้ยโดยตรง"
     },
     {
-      "id": "N53",
-      "title": "Gold Gains as Crude Oil Plunges After Trump Defers Military Action Against Iran By Kedia Advisory - Investing.com India",
-      "publisher": "Investing.com India",
-      "published": "2026-12-24T04:59:52+00:00",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcXBvaEduaW81OWFlTk0wUlZwUG05aDlRQXU3S0Jlc05nMkFldXg5T0Vpb0VlcEJ0d19xczR0eG1sSnlKMHlaZ2M1a2tmc3FmQjM5Rm1JbjVhbk42elk0eHdBS2pZN3hjT3QzUy1nMzdoTFNnTFlxRnZJUEY3UkhxajVYOHBIamxLa1VNYUJPY2NLaGI2czlXbFNRbWhTeERwNGF4dlRqQkRlZ2N6cnZkQnlKampxSm5OaWJBVF9pWnNxaEJzdjRnNmEtX0NJLVk?oc=5",
-      "snippet": "Gold Gains as Crude Oil Plunges After Trump Defers Military Action Against Iran By Kedia Advisory Investing.com India",
-      "summary": "Gold Gains as Crude Oil Plunges After Trump Defers Military Action Against Iran By Kedia Advisory Investing.com India",
-      "direction": "up",
-      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวรายงานราคาทองแข็งขึ้น · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
-      "market_reaction": "ข้อมูลราคาใกล้ทรงตัวใน snapshot · พาดหัวรายงานราคาทองแข็งขึ้น",
-      "hot_reason": "คัดจากคำในพาดหัว: กล่าวถึงราคาทอง + น้ำมัน/เงินเฟ้อ + ภูมิรัฐศาสตร์"
+      "id": "AP20261230geo",
+      "title": "เรือถูกโจมตีนอกชายฝั่ง UAE ท่ามกลางความตึงเครียดในภูมิภาค",
+      "publisher": "Associated Press",
+      "published": "2026-12-30T10:12:16Z",
+      "url": "https://apnews.com/article/3f071bcb9d946e62e5ffb7f6c6fe8bad",
+      "snippet": "AP อ้างหน่วยเฝ้าระวังทางทะเลอังกฤษว่าเรือเกิดไฟไหม้หลังถูกวัตถุพุ่งชน",
+      "summary": "ติดตามความเสี่ยงต่อเส้นทางพลังงานและความต้องการสินทรัพย์ปลอดภัย",
+      "direction": "watch",
+      "response": "ความเสี่ยงเพิ่มอาจหนุนทอง แต่ดอลลาร์และยีลด์อาจหักล้าง",
+      "market_reaction": "ยังไม่ยืนยันผลโดยตรงต่อราคาทอง",
+      "hot_reason": "ความเสี่ยงภูมิรัฐศาสตร์เกี่ยวข้องกับเส้นทางพลังงาน"
+    },
+    {
+      "id": "AP20261230stocks",
+      "title": "หุ้นสหรัฐฯ อ่อนตัวก่อนรายงานประชุม Fed",
+      "publisher": "Associated Press",
+      "published": "2026-12-30T05:10:01Z",
+      "url": "https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad",
+      "snippet": "AP รายงานตลาดหุ้นสหรัฐฯ อ่อนตัวต่อเนื่องในช่วงท้ายปีและตลาดจับตาทิศทางดอกเบี้ย",
+      "summary": "การคาดการณ์ดอกเบี้ยและบรรยากาศเสี่ยงมีผลต่อสินทรัพย์ปลอดภัย",
+      "direction": "watch",
+      "response": "หุ้นอ่อนอาจหนุนความต้องการทอง แต่ดอกเบี้ยสูงเป็นแรงต้าน",
+      "market_reaction": "ไม่ยืนยันว่าการลงของหุ้นทำให้ทองขยับ"
     }
   ],
-  "news_updated_at": "2026-12-28T15:14:15.948Z",
+  "news_updated_at": "2026-12-30T17:29:39.000Z",
   "news_candidates": 40,
   "ai_updated_at": "2026-12-28T05:08:16.183Z",
   "status": {
@@ -518,6 +529,6 @@
     "live_quote": "ok",
     "indicators": "stale"
   },
-  "news_source_note": "GoldPrice.dev $3,596.73 ณ 19:11 น. ไทย · ราคาสมาคมฯ จาก rakatong.com 16:42 น. รับซื้อ 57,950 ขายออก 58,150 · แนวรับต้านอ้างราคาปิดถึง 25 ธ.ค.",
+  "news_source_note": "ตรวจ Reuters ผ่าน MarketScreener และ AP วันที่ 30 ธ.ค.; ราคาสมาคมฯ ประกาศครั้งที่ 23 เวลา 16:20 น. รับซื้อ 57,050 ขายออก 57,250 จาก https://newgta.goldtraders.or.th/?p=14373 · ข่าวและราคาเป็นข้อมูลตามเวลาต้นทาง",
   "generated_at_bangkok": "2026-12-27T08:39:21.417981+07:00"
 }
