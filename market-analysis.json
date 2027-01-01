@@ -12,9 +12,9 @@
     "fx_source": "Frankfurter · อัตราอ้างอิงรายวัน USD/THB"
   },
   "technical": {
-    "spot": 3522.82,
-    "fx_usd_thb": 33.989,
-    "estimated_thb_per_baht": 56650,
+    "spot": 3575.9,
+    "fx_usd_thb": 34.09,
+    "estimated_thb_per_baht": 57650,
     "daily_change_pct": 0.06,
     "indicators": {
       "ema20": 3635.6,
@@ -40,25 +40,25 @@
     "sma20": 3672.13,
     "sma_period": 20,
     "ema50": 3651.29,
-    "trend": "แกว่งตัว/สัญญาณผสม",
+    "trend": "รอแท่ง OHLC ใหม่ยืนยันทิศทาง",
     "support": [
       {
-        "low": 3502.59,
-        "high": 3525.37
+        "low": 3540.83,
+        "high": 3562.51
       },
       {
-        "low": 3448.16,
-        "high": 3470.94
+        "low": 3520.62,
+        "high": 3520.62
       }
     ],
     "resistance": [
       {
-        "low": 3574.7,
-        "high": 3597.48
+        "low": 3576.57,
+        "high": 3579.9
       },
       {
-        "low": 3651.12,
-        "high": 3673.9
+        "low": 3595.28,
+        "high": 3624.76
       }
     ],
     "last_closed_bar": {
@@ -68,10 +68,11 @@
       "low": 3513.9775,
       "close": 3520.6185
     },
-    "source": "GoldPrice.dev · XAU/USD Spot OHLC รายวัน (ใช้แท่งปิดแล้ว) + GoldPriceZone Spot/FX",
-    "method": "Pivot swing 2 แท่งซ้าย/ขวา จัดกลุ่มระดับใกล้กันร่วมกับ high/low 10 วันและ ATR(14; ใช้ข้อมูล 14 แท่ง); SMA20 ใช้ข้อมูล 20 แท่ง; ราคาไทยประมาณการจาก Spot × USD/THB × 0.47296",
-    "quote_updated": "2026-12-31T01:24:00.652503+00:00",
-    "fx_reference_date": "2026-12-31"
+    "source": "GoldPrice.dev Spot 1 ม.ค. 17:21 UTC และราคาปิดถึง 31 ธ.ค. · USD/THB PEXX 1 ม.ค. 00:20 UTC",
+    "method": "แนวเฝ้าระวังจากกลุ่มราคาปิดย้อนหลัง 30 ค่า ห่างกันไม่เกิน $15 และกว้างไม่เกิน $35 ไม่ใช่แนวจาก OHLC ใหม่ · อินดิเคเตอร์เดิมจากแท่ง 30 ธ.ค. · ทองไทยประมาณ Spot × USD/THB × 0.47296",
+    "quote_updated": "2027-01-01T17:21:00Z",
+    "fx_reference_date": "2027-01-01",
+    "levels_updated_at": "2027-01-01T18:14:17Z"
   },
   "daily_bars": [
     {
@@ -253,6 +254,31 @@
   ],
   "news": [
     {
+      "id": "AP20270101geo",
+      "title": "อิหร่านเตรียมหารือรัฐมนตรีต่างประเทศภูมิภาคท่ามกลางความตึงเครียด",
+      "publisher": "Associated Press",
+      "published": "2027-01-01T09:14:06Z",
+      "url": "https://apnews.com/article/3f0e95770678ea3bff06f2b4313c986d",
+      "snippet": "AP รายงานแผนหารือระดับภูมิภาคและความตึงเครียดในเส้นทางขนส่ง",
+      "summary": "ความเสี่ยงด้านพลังงานและการเดินเรือยังต้องติดตาม",
+      "direction": "watch",
+      "response": "หากความเสี่ยงเพิ่มอาจหนุนทอง แต่ดอลลาร์และเงินเฟ้ออาจหักล้าง",
+      "market_reaction": "ยังไม่มีหลักฐานยืนยันผลโดยตรงต่อราคาทอง",
+      "hot_reason": "ความเสี่ยงภูมิรัฐศาสตร์อาจกระทบพลังงานและสินทรัพย์ปลอดภัย"
+    },
+    {
+      "id": "AP20270101markets",
+      "title": "ตลาดหุ้นโลกปิดวันปีใหม่ เตรียมกลับมาเปิดสัปดาห์หน้า",
+      "publisher": "Associated Press",
+      "published": "2027-01-01T03:02:35Z",
+      "url": "https://apnews.com/article/336451e25b4884a601ec0e85366b7543",
+      "snippet": "ตลาดหลายประเทศหยุดวันปีใหม่",
+      "summary": "สภาพคล่องช่วงวันหยุดต่ำ ควรระวังราคาอ้างอิง",
+      "direction": "watch",
+      "response": "ช่วงวันหยุดราคาอาจไม่สะท้อนภาวะซื้อขายปกติ",
+      "market_reaction": "ไม่ยืนยันผลต่อทองโดยตรง"
+    },
+    {
       "id": "N2",
       "title": "Gold price tests $3,500 as Fed minutes fuel more rate hike bets - FXStreet",
       "publisher": "FXStreet",
@@ -287,6 +313,19 @@
       "direction": "watch",
       "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
       "market_reaction": "ข้อมูลราคาใกล้ทรงตัวใน snapshot · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
+    },
+    {
+      "id": "FED20261230",
+      "title": "Fed เผยรายงานประชุมเดือนธันวาคม",
+      "publisher": "Federal Reserve",
+      "published": "2026-12-30",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "snippet": "รายงานประชุม FOMC วันที่ 8–9 ธันวาคม เผยแพร่ 30 ธันวาคม",
+      "summary": "อ่านมุมมองนโยบายและเงินเฟ้อจากรายงานฉบับจริง",
+      "direction": "down",
+      "response": "หากตลาดคาดดอกเบี้ยสูงนาน ต้นทุนถือทองอาจเพิ่ม",
+      "market_reaction": "ผลต่อทองขึ้นกับการเปลี่ยนแปลงของดอลลาร์และผลตอบแทนพันธบัตร",
+      "hot_reason": "นโยบายดอกเบี้ยสหรัฐฯ มีผลต่อทองโดยตรง"
     },
     {
       "id": "N8",
@@ -455,81 +494,58 @@
       "direction": "mixed",
       "response": "ประเมินเบื้องต้นจากพาดหัว: สัญญาณในพาดหัวขัดกัน: ดอลลาร์อ่อนอาจหนุนทอง ขณะที่ ตลาดกังวลดอกเบี้ยสูง/ขึ้นดอกเบี้ย · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
       "market_reaction": "ข้อมูลราคาใกล้ทรงตัวใน snapshot · สัญญาณในพาดหัวขัดกัน: ดอลลาร์อ่อนอาจหนุนทอง ขณะที่ ตลาดกังวลดอกเบี้ยสูง/ขึ้นดอกเบี้ย"
-    },
-    {
-      "id": "N12",
-      "title": "Dollar eases as China trade truce lifts yuan, inflation limits losses - Investing.com",
-      "publisher": "Investing.com",
-      "published": "2026-12-24T04:59:02+00:00",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORm8yQldTWE0xWndsa2V3bkVrWGFmNG1jS1hDdG42a3ZoY2s3T3pXTDl4cGdCb3pQaHMtaUxsY2M2R3lHMjI4SzgwY05QTGxvNlFTWEQxaHhYR2ExVk9hQlJoQkg1bnRGU3dfbnpEc1RhVzM5UjE5QlJ6Z0s3c29MdE9QRlR1RWpYLXBqWWprMUp5c2p4eFNySVhaYlJWR29vMDJCYXljWmdYSTV3UlZOSm10cFdUMFlLbUY1dUo0bUw0cHpSMFI4?oc=5",
-      "snippet": "Dollar eases as China trade truce lifts yuan, inflation limits losses Investing.com",
-      "summary": "Dollar eases as China trade truce lifts yuan, inflation limits losses Investing.com",
-      "direction": "watch",
-      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
-      "market_reaction": "ข้อมูลราคาใกล้ทรงตัวใน snapshot · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
-    },
-    {
-      "id": "N1",
-      "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook By Investing.com - Investing.com",
-      "publisher": "Investing.com",
-      "published": "2026-12-24T03:40:07+00:00",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS29tclNmQnNlaHNzR1lDMEtuWVR3LWcyTi1jU2RyM3RsSExuV2JfTEpZVDhQcFFmSkdxUWRlWVFmX25EbV91aVVSTF9JTzAwWFpUNS1lSWw1UVMzWHdSOExFMFhBcTdfVG9BeFg2aFFLRFhpQWZoWjdPb0FITmtTOHU1VENhZWZLb1k2U21jNkNUYmJ3SHAwUkxSWVlXQjRPWUV0SlppTlRZSHdHR3ZldnptUEMtU3lWWXB1OW03OGRaQ3J6TkVWcl9HaS1kLXc?oc=5",
-      "snippet": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook By Investing.com Investing.com",
-      "summary": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook By Investing.com Investing.com",
-      "direction": "up",
-      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวรายงานราคาทองแข็งขึ้น · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
-      "market_reaction": "ข้อมูลราคาใกล้ทรงตัวใน snapshot · พาดหัวรายงานราคาทองแข็งขึ้น"
-    },
-    {
-      "id": "N6",
-      "title": "Gold Price Forecast: XAU/USD holds $3,600 amid thin trading on Christmas Eve - FXStreet",
-      "publisher": "FXStreet",
-      "published": "2026-12-24T03:22:16+00:00",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcEk0WHdLczI4UGN6anRkUkRxRHF1MFRQenc1Q1RuVEJXYWxDeTk3U2J5STBUM0dSNEE2VEdOS0VGcHd3d0RZdVk5R2p6V21WV1lDV1JXQ1B1M2pERi1WRURhWldqRzBSX0tBZFFKRDlXX2ZXeU11cTF4R3pnLXlpRXowVWd6ZHdqV19JNy1lOVVhaEZfTEZpVzRDZEZyYkcxREdmY0xVTF91Y3ltMERvUEs2RENqd3JIZHdqamhn?oc=5",
-      "snippet": "Gold Price Forecast: XAU/USD holds $3,600 amid thin trading on Christmas Eve FXStreet",
-      "summary": "Gold Price Forecast: XAU/USD holds $3,600 amid thin trading on Christmas Eve FXStreet",
-      "direction": "watch",
-      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
-      "market_reaction": "ข้อมูลราคาใกล้ทรงตัวใน snapshot · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้"
     }
   ],
   "hot_news": [
     {
-      "id": "N4",
-      "title": "Gold Slips As Persistent US Inflation Raises Expectations Of Further Fed Rate Hikes By Kedia Advisory - Investing.com India",
-      "publisher": "Investing.com India",
-      "published": "2026-12-29T10:35:10+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTDA1elhCeHpnQVFyQm02bmxobmc1eVVmTVBfRnFWN1JCZnB1ZUI2RWlQVFhGREZ0NXIxaEZFMmFPekFET1VvSWJ6a0FLSDVvRE01b0JiaFJrMGMyemQ2X3loc1hnaGNCeDFfd2FyRGNuMnNVRlJudXJsNHhIajczUURSQlhyRTBmc05CbXlUUUZQT3EyZDYyR1RHVnltSHRPZ2hRVFJwWUgtbmJYWmJRSHZMOEREMXFOWXZQUmFqQ3JCZTk5cUtzQVk3enc4RHdaUTVOZw?oc=5",
-      "snippet": "Gold Slips As Persistent US Inflation Raises Expectations Of Further Fed Rate Hikes By Kedia Advisory Investing.com India",
-      "summary": "Gold Slips As Persistent US Inflation Raises Expectations Of Further Fed Rate Hikes By Kedia Advisory Investing.com India",
-      "direction": "down",
-      "response": "ประเมินเบื้องต้นจากพาดหัว: ตลาดกังวลดอกเบี้ยสูง/ขึ้นดอกเบี้ย · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
-      "market_reaction": "ข้อมูลราคาใกล้ทรงตัวใน snapshot · ตลาดกังวลดอกเบี้ยสูง/ขึ้นดอกเบี้ย",
-      "hot_reason": "คัดจากคำในพาดหัว: กล่าวถึงราคาทอง + ดอกเบี้ย/ยีลด์ + น้ำมัน/เงินเฟ้อ"
+      "id": "AP20270101geo",
+      "title": "อิหร่านเตรียมหารือรัฐมนตรีต่างประเทศภูมิภาคท่ามกลางความตึงเครียด",
+      "publisher": "Associated Press",
+      "published": "2027-01-01T09:14:06Z",
+      "url": "https://apnews.com/article/3f0e95770678ea3bff06f2b4313c986d",
+      "snippet": "AP รายงานแผนหารือระดับภูมิภาคและความตึงเครียดในเส้นทางขนส่ง",
+      "summary": "ความเสี่ยงด้านพลังงานและการเดินเรือยังต้องติดตาม",
+      "direction": "watch",
+      "response": "หากความเสี่ยงเพิ่มอาจหนุนทอง แต่ดอลลาร์และเงินเฟ้ออาจหักล้าง",
+      "market_reaction": "ยังไม่มีหลักฐานยืนยันผลโดยตรงต่อราคาทอง",
+      "hot_reason": "ความเสี่ยงภูมิรัฐศาสตร์อาจกระทบพลังงานและสินทรัพย์ปลอดภัย"
     },
     {
-      "id": "N13",
-      "title": "Brent and WTI Crude Oil higher on Hormuz problems, Gold and Silver continuing lower [Video] - FXStreet",
-      "publisher": "FXStreet",
-      "published": "2026-12-29T10:02:46+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN3E1T3JuTEFfa2Q1ZUVMVXV1ajFGb0FZZEN6TG9YTjdPSThGZXlZcDNQOVpPOUNaX3d3TGFuM2EweHFvZG04V0IzSHdOVjRCbTJuVXEtOVN1MTJqMmhLYm1xX29xNG9UUDJvcHQ5dGZNVzJuaGlhR0wzelJwNEJhbkF0Z21YZ2g0elQxcEYzd2JRZXZWTjdEZkxkZVVGYUZWQ3NlZXdBQVVPN0pjOEZRTTlyVTRjMlMtUk9SQm5NVk5ZS1JlMWZHSURrWE9QWmcx?oc=5",
-      "snippet": "Brent and WTI Crude Oil higher on Hormuz problems, Gold and Silver continuing lower [Video] FXStreet",
-      "summary": "Brent and WTI Crude Oil higher on Hormuz problems, Gold and Silver continuing lower [Video] FXStreet",
+      "id": "AP20270101markets",
+      "title": "ตลาดหุ้นโลกปิดวันปีใหม่ เตรียมกลับมาเปิดสัปดาห์หน้า",
+      "publisher": "Associated Press",
+      "published": "2027-01-01T03:02:35Z",
+      "url": "https://apnews.com/article/336451e25b4884a601ec0e85366b7543",
+      "snippet": "ตลาดหลายประเทศหยุดวันปีใหม่",
+      "summary": "สภาพคล่องช่วงวันหยุดต่ำ ควรระวังราคาอ้างอิง",
       "direction": "watch",
-      "response": "ประเมินเบื้องต้นจากพาดหัว: พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้ · เป็นเพียงสัญญาณคำสำคัญ โปรดเปิดอ่านต้นทางเพื่อดูบริบท",
-      "market_reaction": "ข้อมูลราคาใกล้ทรงตัวใน snapshot · พาดหัวไม่มีสัญญาณทิศทางที่กฎตรวจจับได้ หรือเป็นข่าวภูมิรัฐศาสตร์/ปัจจัยหลายด้านที่ยังสรุปผลต่อทองไม่ได้",
-      "hot_reason": "คัดจากคำในพาดหัว: กล่าวถึงราคาทอง + น้ำมัน/เงินเฟ้อ + ภูมิรัฐศาสตร์"
+      "response": "ช่วงวันหยุดราคาอาจไม่สะท้อนภาวะซื้อขายปกติ",
+      "market_reaction": "ไม่ยืนยันผลต่อทองโดยตรง"
+    },
+    {
+      "id": "FED20261230",
+      "title": "Fed เผยรายงานประชุมเดือนธันวาคม",
+      "publisher": "Federal Reserve",
+      "published": "2026-12-30",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "snippet": "รายงานประชุม FOMC วันที่ 8–9 ธันวาคม เผยแพร่ 30 ธันวาคม",
+      "summary": "อ่านมุมมองนโยบายและเงินเฟ้อจากรายงานฉบับจริง",
+      "direction": "down",
+      "response": "หากตลาดคาดดอกเบี้ยสูงนาน ต้นทุนถือทองอาจเพิ่ม",
+      "market_reaction": "ผลต่อทองขึ้นกับการเปลี่ยนแปลงของดอลลาร์และผลตอบแทนพันธบัตร",
+      "hot_reason": "นโยบายดอกเบี้ยสหรัฐฯ มีผลต่อทองโดยตรง"
     }
   ],
-  "news_updated_at": "2026-12-31T01:40:03.901588+00:00",
+  "news_updated_at": "2027-01-01T18:14:53Z",
   "news_candidates": 20,
   "ai_updated_at": "2026-12-31T01:40:03.901588+00:00",
   "status": {
-    "technical": "ok",
-    "news": "rss_headline_heuristic",
+    "technical": "partial",
+    "news": "source_review",
     "ai": "rules_based_no_api_key",
-    "live_quote": "ok"
+    "live_quote": "ok",
+    "indicators": "stale"
   },
-  "news_source_note": "พาดหัว/ข้อความย่อจาก Google News RSS; หากไม่มี API key จะประเมินทิศทางด้วยกฎคำสำคัญเบื้องต้น ไม่ใช่การอ่านบทความเต็ม และไม่ยืนยันว่าเป็นสาเหตุของราคา",
+  "news_source_note": "ตรวจ AP 1 ม.ค. และรายงาน FOMC 30 ธ.ค. · สมาคมค้าทองคำ 1 ม.ค. 09:01 น. ครั้งที่ 1 รับซื้อ 57,600 ขายออก 57,800 https://newgta.goldtraders.or.th/?p=17956 · USD/THB PEXX 34.09 ณ 1 ม.ค. 00:20 UTC เป็นอัตราอ้างอิงเก่า",
   "generated_at_bangkok": "2026-12-31T08:40:01.246257+07:00"
 }
